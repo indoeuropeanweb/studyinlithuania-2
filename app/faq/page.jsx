@@ -60,7 +60,7 @@ const page = () => {
 const faqData = [
   {
     "id": 1,
-    "question": "1. Is Lithuania good for Indian students?",
+    "question": "1. Acceptance of Terms",
     "answer": "Yes, Lithuania is becoming a popular destination for Indian students because of its affordable education, globally recognized universities, safe environment, and English-taught programs."
   },
   {

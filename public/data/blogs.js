@@ -5687,7 +5687,6 @@ export const blogs = [
     }
   ]
 },
-
 {
   id: 14,
   title: "9 Questions to Ask Before Choosing a Study in Lithuania Consultant in West Delhi",
@@ -6119,4 +6118,1837 @@ export const blogs = [
     }
   ]
 },
+{
+    id: 15,
+    title: "Lithuania After Class 12: Is It Worth It in 2027?",
+    slug: "lithuania-after-class-12",
+    metaTitle: "Study in Lithuania After 12th in 2027: Courses, Fees & Eligibility",
+    metaDescription:
+      "Explore studying in Lithuania after Class 12 in 2027. Discover eligibility, bachelor's courses, top universities, tuition fees, living costs and student TRP requirements.",
+    keywords: [
+      "study in Lithuania after 12th",
+      "Lithuania after 12th",
+      "study in Lithuania for Indian students",
+      "Lithuania universities",
+      "bachelor's courses in Lithuania",
+      "Lithuania admission requirements",
+      "Lithuania tuition fees",
+      "Lithuania cost of living",
+      "Lithuania student visa",
+      "Lithuania student TRP",
+      "study abroad after 12th",
+      "study in Europe after 12th",
+      "Lithuania without IELTS",
+      "Lithuania study abroad consultants"
+    ],
+
+    image: "/images/blogs/lithuania-after-class-12.webp",
+    category: "Study in Lithuania",
+    publishDate: "",
+    readingTime: "8 min read",
+
+    sections: [
+      {
+        type: "paragraph",
+        content:
+          "In India every student has a dream of studying abroad, especially a country like Lithuania where students are welcomed to fulfill their ambitions. The environment definitely plays a vast role in building practical skills and for the future as well. Lithuania offers a combination of European education, relatively affordable study options, and a welcoming international student environment."
+      },
+      {
+        type: "paragraph",
+        content: "Here are some reasons why Lithuania deserves consideration in 2027:"
+      },
+      {
+        type: "list",
+        items: [
+          {
+            title: "Affordable European Education",
+            content:
+              "Compared with several popular Western European destinations, Lithuania offers comparatively reasonable tuition fees and living expenses."
+          },
+          {
+            title: "English-Taught Bachelor's Programmes",
+            content:
+              "International students can choose from a wide range of programmes taught in English."
+          },
+          {
+            title: "International Exposure",
+            content:
+              "Studying alongside students from different countries helps develop communication, independence and intercultural skills."
+          },
+          {
+            title: "Practical Learning",
+            content:
+              "Many universities combine academic education with projects, internships and industry-oriented learning."
+          },
+          {
+            title: "European Degree",
+            content:
+              "Qualifications from recognised Lithuanian higher education institutions follow European higher education frameworks."
+          },
+          {
+            title: "Student-Friendly Cities",
+            content:
+              "Vilnius, Kaunas and Klaipėda offer different academic environments, accommodation options and student experiences."
+          }
+        ]
+      },
+      {
+        type: "paragraph",
+        content:
+          "For Indian students who want to begin their international education directly after school, Lithuania can be a practical option worth exploring."
+      },
+
+      // Eligibility Requirements
+      {
+        type: "heading",
+        content: "Eligibility Requirements for Indian Students After Class 12"
+      },
+      {
+        type: "paragraph",
+        content:
+          "Before applying, students should understand the academic and language requirements of their chosen university. Admission criteria can differ depending on the course, institution and educational background."
+      },
+      {
+        type: "paragraph",
+        content:
+          "Generally, Indian students planning to pursue a bachelor's degree in Lithuania should meet the following requirements:"
+      },
+      {
+        type: "list",
+        items: [
+          {
+            title: "Class 12 Qualification",
+            content:
+              "Completion of Class 12 from a recognised Indian education board, such as CBSE, ISC or a recognised state board."
+          },
+          {
+            title: "Academic Performance",
+            content:
+              "Students should have satisfactory marks in relevant subjects. Some universities and programmes may require 50–60% or higher, but there is no universal percentage requirement for every Lithuanian university."
+          },
+          {
+            title: "Subject Requirements",
+            content:
+              "Students applying for engineering, IT or science programmes may need mathematics, physics or other relevant subjects."
+          },
+          {
+            title: "English Language Proficiency",
+            content:
+              "Applicants must demonstrate sufficient English language ability through an accepted test or alternative university-approved proof."
+          },
+          {
+            title: "Additional Assessments",
+            content:
+              "Certain courses may require entrance examinations, interviews, portfolios or motivation letters."
+          }
+        ]
+      },
+      {
+        type: "subheading",
+        content: "What is the minimum percentage required to study in Lithuania after 12th?"
+      },
+      {
+        type: "paragraph",
+        content:
+          "There is no single minimum percentage applicable to every university. Some institutions may accept students with approximately 50% marks, while competitive programmes can have higher academic expectations. Your Class 12 subjects and overall academic profile also matter. The best approach is to check individual course requirements before submitting an application."
+      },
+
+      // Bachelor's Courses
+      {
+        type: "heading",
+        content: "Best Bachelor's Courses in Lithuania After 12th"
+      },
+      {
+        type: "paragraph",
+        content:
+          "One of the biggest advantages of studying in Lithuania is the variety of undergraduate programmes available to international students. Students from Science, Commerce and Arts backgrounds can explore courses according to their interests and career plans."
+      },
+      {
+        type: "paragraph",
+        content:
+          "Here are some popular study areas to consider for the 2027 intake."
+      },
+      {
+        type: "subheading",
+        content: "1. Courses After 12th Science"
+      },
+      {
+        type: "paragraph",
+        content:
+          "Students with Physics, Chemistry, Mathematics or Biology can explore:"
+      },
+      {
+        type: "list",
+        items: [
+          "Computer Science and Information Technology",
+          "Artificial Intelligence and Data Science",
+          "Mechanical and Electrical Engineering",
+          "Civil Engineering",
+          "Biotechnology and Life Sciences",
+          "Nursing and Health Sciences, where eligible"
+        ]
+      },
+      {
+        type: "subheading",
+        content: "2. Courses After 12th Commerce"
+      },
+      {
+        type: "paragraph",
+        content:
+          "Commerce students interested in business, finance and management can consider:"
+      },
+      {
+        type: "list",
+        items: [
+          "Business Management",
+          "International Business",
+          "Finance and Accounting",
+          "Economics",
+          "Marketing and Digital Marketing",
+          "Logistics and Supply Chain Management"
+        ]
+      },
+      {
+        type: "subheading",
+        content: "3. Courses After 12th Arts and Humanities"
+      },
+      {
+        type: "paragraph",
+        content:
+          "Students from Arts and Humanities backgrounds can explore:"
+      },
+      {
+        type: "list",
+        items: [
+          "Communication and Media Studies",
+          "Creative Industries",
+          "Psychology, where offered",
+          "Tourism and Hospitality Management",
+          "Public Relations",
+          "Social Sciences"
+        ]
+      },
+      {
+        type: "subheading",
+        content: "How to choose the right course?"
+      },
+      {
+        type: "paragraph",
+        content:
+          "Instead of selecting a programme simply because it is popular, consider your previous subjects, interests, career goals, course curriculum and future employment opportunities. A well-matched course can make your international education more meaningful."
+      },
+
+      // Universities
+      {
+        type: "heading",
+        content: "Top Universities in Lithuania for International Students"
+      },
+      {
+        type: "paragraph",
+        content:
+          "Selecting the right university is just as important as selecting the right course. Lithuania has several established higher education institutions offering bachelor's programmes in English."
+      },
+      {
+        type: "paragraph",
+        content:
+          "Here are some universities Indian students can explore for the 2027 intake:"
+      },
+      {
+        type: "list",
+        items: [
+          {
+            title: "Vilnius University",
+            content:
+              "Business, Economics, Life Sciences and Social Sciences."
+          },
+          {
+            title: "VILNIUS TECH",
+            content:
+              "Engineering, IT, Artificial Intelligence and Business."
+          },
+          {
+            title: "Kaunas University of Technology",
+            content:
+              "Technology, Engineering and Computer Science."
+          },
+          {
+            title: "Vytautas Magnus University",
+            content:
+              "Social Sciences, Humanities and Business."
+          },
+          {
+            title: "ISM University of Management and Economics",
+            content:
+              "International Business, Economics and Management."
+          },
+          {
+            title: "Klaipėda University",
+            content:
+              "Marine Sciences, Engineering and Social Sciences."
+          }
+        ]
+      },
+      {
+        type: "paragraph",
+        content:
+          "Each institution has its own admission criteria, programme availability and tuition structure. Students should visit university websites to check the latest bachelor's programmes, English-language requirements and application deadlines."
+      },
+
+      // Tuition Fees
+      {
+        type: "heading",
+        content: "Tuition Fees and Cost of Living in Lithuania in 2027"
+      },
+      {
+        type: "paragraph",
+        content:
+          "Budget planning is an important part of the decision to study abroad. Lithuania is worth considering because its tuition fees and everyday expenses can be comparatively manageable for international students."
+      },
+      {
+        type: "subheading",
+        content: "Average Bachelor's Tuition Fees"
+      },
+      {
+        type: "paragraph",
+        content:
+          "The following figures provide an indicative budget for undergraduate education:"
+      },
+      {
+        type: "list",
+        items: [
+          {
+            title: "Bachelor's tuition fees",
+            content: "€1,300–€5,000+ per year."
+          },
+          {
+            title: "Accommodation",
+            content: "€150–€400 per month."
+          },
+          {
+            title: "Food and groceries",
+            content: "€150–€250 per month."
+          },
+          {
+            title: "Local transportation",
+            content: "€20–€50 per month."
+          },
+          {
+            title: "Personal expenses",
+            content: "€50–€100 per month."
+          },
+          {
+            title: "Estimated living expenses",
+            content: "€500–€800 per month."
+          }
+        ]
+      },
+      {
+        type: "paragraph",
+        content:
+          "Note: These are planning estimates, not guaranteed 2027 prices. Actual expenses depend on the university, course, city and lifestyle."
+      },
+      {
+        type: "paragraph",
+        content:
+          "For a more specific example, VILNIUS TECH lists annual 2027–2028 bachelor's tuition fees of €3,950 for selected business programmes and €4,950 for engineering, IT and technology programmes. Architecture and certain specialised programmes have higher fees."
+      },
+      {
+        type: "subheading",
+        content: "How Much Money Should You Plan?"
+      },
+      {
+        type: "paragraph",
+        content:
+          "Students should calculate more than just their first-year tuition fees. Their budget should also include accommodation deposits, food, transportation, health insurance, university application charges, residence permit expenses and initial travel costs."
+      },
+      {
+        type: "paragraph",
+        content:
+          "Comparing the complete cost of different universities can help students find affordable universities in Lithuania for a bachelor's degree without compromising on course quality."
+      },
+
+      // IELTS
+      {
+        type: "heading",
+        content: "Can You Study in Lithuania Without IELTS?"
+      },
+      {
+        type: "paragraph",
+        content:
+          "Yes, studying in Lithuania without IELTS may be possible, depending on the university and its English-language admission policy. However, this does not mean that English proficiency requirements are completely removed. Universities need to ensure that international students can understand lectures, complete assignments and communicate effectively."
+      },
+      {
+        type: "paragraph",
+        content:
+          "Some institutions accept alternative English-language qualifications, including:"
+      },
+      {
+        type: "list",
+        items: [
+          "TOEFL iBT",
+          "PTE Academic",
+          "Duolingo English Test",
+          "Cambridge English qualifications",
+          "Other university-approved English proficiency certificates"
+        ]
+      },
+      {
+        type: "paragraph",
+        content: [
+          {
+            type: "text",
+            text: "For example, "
+          },
+          {
+            type: "bold",
+            text: "Vilnius University"
+          },
+          {
+            type: "text",
+            text:
+              " accepts several alternatives to IELTS for its English-taught bachelor's programmes, including TOEFL, PTE and Duolingo, subject to the required scores. "
+          },
+          {
+            type: "bold",
+            text: "ISM University"
+          },
+          {
+            type: "text",
+            text:
+              " also provides multiple English proficiency options."
+          }
+        ]
+      },
+
+      // Student TRP
+      {
+        type: "heading",
+        content: "Lithuania Student Visa and Temporary Residence Permit (TRP) Requirements"
+      },
+      {
+        type: "paragraph",
+        content:
+          "After receiving an admission offer, Indian students must prepare for the immigration process. Since India is outside the European Union, students pursuing full-time degree programmes generally need a Lithuanian Temporary Residence Permit (TRP)."
+      },
+      {
+        type: "paragraph",
+        content:
+          "The Lithuania student TRP process for Indian students in 2027 should be started well before the intended travel date."
+      },
+      {
+        type: "subheading",
+        content: "How Does the Lithuania Student TRP Process Work?"
+      },
+      {
+        type: "paragraph",
+        content:
+          "The general process involves the following steps:"
+      },
+      {
+        type: "list",
+        items: [
+          {
+            title: "1. Receive University Admission",
+            content:
+              "Obtain your official admission confirmation and complete the university's required formalities."
+          },
+          {
+            title: "2. Get the Mediation Letter",
+            content:
+              "Your university provides the necessary mediation information or number for the residence permit application."
+          },
+          {
+            title: "3. Create a MIGRIS Application",
+            content:
+              "Complete the relevant application through Lithuania's Migration Information System."
+          },
+          {
+            title: "4. Prepare Financial Documents",
+            content:
+              "Submit evidence of sufficient funds for your stay in Lithuania."
+          },
+          {
+            title: "5. Arrange Health Insurance",
+            content:
+              "Obtain insurance that meets the applicable immigration requirements."
+          },
+          {
+            title: "6. Book a VFS Appointment",
+            content:
+              "Follow the instructions for submitting your application and biometrics through the authorised service provider in India."
+          },
+          {
+            title: "7. Wait for the Decision",
+            content:
+              "Once approved, follow the instructions for receiving your residence permit card."
+          }
+        ]
+      },
+      {
+        type: "paragraph",
+        content:
+          "For Indian applicants, the Lithuanian Migration Department lists VFS Global centres in New Delhi and Mumbai for temporary residence permit services."
+      },
+      {
+        type: "paragraph",
+        content:
+          "The exact financial requirements, fees, processing timelines and application procedures can change. Students should check the latest official immigration instructions before applying for the 2027 intake."
+      },
+
+      // Documents
+      {
+        type: "heading",
+        content: "Documents Required to Study in Lithuania After 12th"
+      },
+      {
+        type: "paragraph",
+        content:
+          "Preparing documents early can help students avoid unnecessary admission and visa delays. Here is a general checklist for Indian applicants:"
+      },
+      {
+        type: "subheading",
+        content: "Academic Documents"
+      },
+      {
+        type: "list",
+        items: [
+          "Class 10 marksheet and certificate",
+          "Class 12 marksheet and passing certificate",
+          "Academic transcripts, if requested",
+          "English proficiency certificate, if applicable"
+        ]
+      },
+      {
+        type: "subheading",
+        content: "Personal Documents"
+      },
+      {
+        type: "list",
+        items: [
+          "Valid Indian passport",
+          "Recent passport-size photographs",
+          "Updated CV, if required",
+          "Statement of Purpose or motivation letter, if required"
+        ]
+      },
+      {
+        type: "subheading",
+        content: "University Admission Documents"
+      },
+      {
+        type: "list",
+        items: [
+          "Completed application form",
+          "Course-specific documents",
+          "Application fee payment proof",
+          "Admission or acceptance letter",
+          "Any additional documents requested by the university"
+        ]
+      },
+      {
+        type: "subheading",
+        content: "TRP and Financial Documents"
+      },
+      {
+        type: "list",
+        items: [
+          "University mediation letter number",
+          "Proof of sufficient financial resources",
+          "Valid health insurance",
+          "Police Clearance Certificate, where required",
+          "Accommodation-related documents",
+          "Completed immigration application"
+        ]
+      },
+      {
+        type: "paragraph",
+        content:
+          "Some documents may require official translation, certification, legalisation or an apostille. Requirements depend on the institution and immigration procedure, so students should verify the latest checklist before submission."
+      },
+
+      // Consultants
+      {
+        type: "heading",
+        content: "Why Connect with Lithuania Study Abroad Consultants?"
+      },
+      {
+        type: "paragraph",
+        content:
+          "Planning international education involves several decisions, from selecting the right university to completing admission formalities and preparing for your student residence permit. Working with experienced Lithuania study abroad consultants can make this journey more organised and manageable."
+      },
+      {
+        type: "paragraph",
+        content:
+          "A professional study abroad consultant can assist students with:"
+      },
+      {
+        type: "list",
+        items: [
+          {
+            title: "Career Counselling",
+            content:
+              "Understanding your interests, academic background and future career plans."
+          },
+          {
+            title: "University Shortlisting",
+            content:
+              "Finding suitable universities and bachelor's programmes according to your profile."
+          },
+          {
+            title: "Course Selection",
+            content:
+              "Identifying programmes that match your Class 12 subjects and academic goals."
+          },
+          {
+            title: "Application Assistance",
+            content:
+              "Guidance with university applications, document preparation and submission."
+          },
+          {
+            title: "English Test Preparation",
+            content:
+              "Assistance with IELTS, PTE, Duolingo and other accepted English proficiency tests."
+          },
+          {
+            title: "Visa and TRP Guidance",
+            content:
+              "Understanding the documentation, financial requirements and residence permit application process."
+          }
+        ]
+      },
+      {
+        type: "paragraph",
+        content:
+          "Before making any kind of application mistakes, kindly connect with the right guidance and open your door towards your dream."
+      },
+      {
+        type: "paragraph",
+        content:
+          "Take the first step towards your European education today. Your international career journey can begin with the right course and the right university!"
+      }
+    ],
+
+    faqs: [
+      {
+        question: "Can Indian students study in Lithuania after 12th?",
+        answer:
+          "Yes. Indian students who have completed Class 12 from a recognised board can apply for bachelor's programmes at Lithuanian universities, provided they meet the academic, subject-specific and English-language requirements."
+      },
+      {
+        question:
+          "What is the minimum percentage required to study in Lithuania after 12th?",
+        answer:
+          "There is no fixed percentage requirement across all Lithuanian universities. Some institutions may consider students with 50–60% marks, while competitive programmes may require higher scores."
+      },
+      {
+        question: "Can I study in Lithuania without IELTS after 12th?",
+        answer:
+          "Yes, some universities accept alternative English proficiency tests, such as PTE, TOEFL and Duolingo. Certain institutions may also consider an English-medium education certificate, depending on their admission policies."
+      },
+      {
+        question:
+          "How much does it cost to study in Lithuania for Indian students?",
+        answer:
+          "Bachelor's tuition fees can start from approximately €1,300 per year, while many programmes fall within the €2,500–€5,000 range or higher. Living expenses are generally estimated at €500–€800 per month."
+      },
+      {
+        question:
+          "What is the Lithuania student TRP process for Indian students?",
+        answer:
+          "After securing university admission, students generally need to obtain a mediation letter number, complete their MIGRIS application, arrange financial proof and health insurance, and submit their documents and biometrics through the authorised application process."
+      }
+    ]
+},
+{
+  id: 16,
+  title: "Lithuania Student TRP 2027: PCC, Documents & Application Steps",
+  slug: "lithuania-student-trp-2027",
+  metaTitle: "Lithuania Student TRP 2027: PCC Requirements & How to Apply",
+  metaDescription:
+    "Planning to apply for Lithuania Student TRP 2027? Learn about PCC requirements, essential documents, application steps, processing details and tips for Indian students.",
+  keywords: [
+        "Lithuania Student TRP 2027",
+        "Lithuania Student TRP",
+        "Lithuania Temporary Residence Permit",
+        "Lithuania Student Residence Permit",
+        "Lithuania TRP Documents",
+        "Lithuania PCC Requirements",
+        "Lithuania Student Visa 2027",
+        "Lithuania TRP Application Process",
+        "Lithuania Residence Permit for Indian Students",
+        "Study in Lithuania 2027"
+  ],
+  image: "/images/blogs/lithuania-student-TRP-2027.webp",
+  category: "Study in Lithuania",
+  publishDate: "27-11-2026",
+  readingTime: "9 min read",
+  sections: [
+    {
+      type: "paragraph",
+      content:
+        "Planning to study in Lithuania in 2027? Getting admission to a Lithuanian university is an important milestone, but your journey does not end with an offer letter. As an international student from India, you must also understand the immigration process and obtain the appropriate permission to live in Lithuania during your studies."
+    },
+    {
+      type: "paragraph",
+      content:
+        "One of the most important steps is applying for a Temporary Residence Permit (TRP). Students often have questions about the Lithuania PCC requirement, financial documents, health insurance, accommodation proof and the application procedure."
+    },
+    {
+      type: "paragraph",
+      content:
+        "Understanding these requirements in advance can help you prepare a complete application and avoid unnecessary delays. This guide explains the Lithuania student TRP 2027 process, essential documents, Police Clearance Certificate requirements and practical steps for Indian students."
+    },
+
+    // What Is a Lithuania Student TRP?
+    {
+      type: "heading",
+      content: "What Is a Lithuania Student TRP?"
+    },
+    {
+      type: "paragraph",
+      content:
+        "A Lithuania Temporary Residence Permit (TRP) is an official immigration document that allows eligible non-EU nationals to legally reside in Lithuania for a specified period. International students generally need a temporary residence permit to stay in the country for their higher education programme."
+    },
+    {
+      type: "paragraph",
+      content:
+        "Unlike a short-term visitor visa, a TRP is designed for longer stays and is linked to the purpose of residence, such as education, employment or family reunification."
+    },
+    {
+      type: "paragraph",
+      content:
+        "For Indian students, the Lithuania student TRP is an important part of the study abroad process. After receiving admission from a recognised Lithuanian higher education institution, students must follow the applicable immigration procedure and submit the required documents."
+    },
+    {
+      type: "paragraph",
+      content:
+        "The permit's validity and renewal conditions depend on the applicable immigration rules and the duration of the student's studies."
+    },
+
+    // Who Needs a Lithuania Student TRP?
+    {
+      type: "heading",
+      content: "Who Needs a Lithuania Student TRP in 2027?"
+    },
+    {
+      type: "paragraph",
+      content:
+        "Indian students planning to pursue a full-time degree or other eligible long-term academic programme in Lithuania generally need an appropriate residence authorisation."
+    },
+    {
+      type: "paragraph",
+      content: "You may need to apply for a student TRP if:"
+    },
+    {
+      type: "list",
+      items: [
+        "You have received an admission offer from a Lithuanian university.",
+        "You are planning to pursue a bachelor's or master's degree.",
+        "Your academic programme requires you to stay in Lithuania for an extended period.",
+        "You are a non-EU student who needs legal residence permission for education."
+      ]
+    },
+    {
+      type: "paragraph",
+      content:
+        "The exact procedure can depend on your programme, nationality, residence status and the latest Lithuanian immigration regulations."
+    },
+    {
+      type: "paragraph",
+      content:
+        "Before beginning your application, check the instructions provided by your university and the Lithuanian Migration Department."
+    },
+
+    // Lithuania PCC Requirement
+    {
+      type: "heading",
+      content:
+        "Lithuania PCC Requirement: Is a Police Clearance Certificate Mandatory?"
+    },
+    {
+      type: "paragraph",
+      content:
+        "The Lithuania PCC requirement is an important concern for Indian students preparing their residence permit applications."
+    },
+    {
+      type: "paragraph",
+      content:
+        "A Police Clearance Certificate (PCC) is an official document issued by an authorised government authority to indicate whether an individual has a recorded criminal background within the scope covered by the certificate."
+    },
+    {
+      type: "paragraph",
+      content:
+        "For immigration purposes, a PCC may be requested to establish an applicant's criminal record status. However, students should not assume that every application follows exactly the same document requirements."
+    },
+    {
+      type: "paragraph",
+      content:
+        "Whether you need to submit a PCC depends on the applicable immigration rules, your personal circumstances and the instructions issued for your application."
+    },
+
+    // How to Obtain PCC
+    {
+      type: "subheading",
+      content: "How Can Indian Students Obtain a PCC?"
+    },
+    {
+      type: "paragraph",
+      content:
+        "Indian students who are asked to provide a PCC can generally apply through the Passport Seva system or an authorised Indian Passport Office."
+    },
+    {
+      type: "paragraph",
+      content: "The usual process involves:"
+    },
+    {
+      type: "list",
+      items: [
+        "Visit the official Passport Seva website.",
+        "Register or log in to your account.",
+        "Select the Police Clearance Certificate service.",
+        "Complete the application form with accurate personal information.",
+        "Pay the applicable fee and book an appointment, where required.",
+        "Visit the designated Passport Seva Kendra or Regional Passport Office with the required documents.",
+        "Complete the applicable police verification process.",
+        "Receive the PCC after successful processing."
+      ]
+    },
+    {
+      type: "paragraph",
+      content:
+        "The processing time may vary depending on the applicant's details, verification requirements and location."
+    },
+
+    // PCC Apostille
+    {
+      type: "subheading",
+      content: "Does the PCC Need Apostille or Legalisation?"
+    },
+    {
+      type: "paragraph",
+      content:
+        "If your Lithuanian immigration application requires an Indian PCC, check whether the document must be apostilled or otherwise legalised."
+    },
+    {
+      type: "paragraph",
+      content:
+        "India and Lithuania are parties to the Hague Apostille Convention. Therefore, an apostille may be the relevant authentication route for eligible Indian public documents intended for use in Lithuania."
+    },
+    {
+      type: "paragraph",
+      content:
+        "However, do not arrange authentication automatically without checking the latest instructions. The required format, translation and authentication process should be confirmed with the Lithuanian authorities or your university."
+    },
+
+    // TRP Documents Checklist
+    {
+      type: "heading",
+      content:
+        "Lithuania TRP Documents: Complete Checklist for Indian Students"
+    },
+    {
+      type: "paragraph",
+      content:
+        "Preparing the correct paperwork is one of the most important parts of the Lithuania student TRP 2027 application. Missing, expired or inconsistent documents can lead to additional requests and processing delays."
+    },
+    {
+      type: "paragraph",
+      content:
+        "Below are the key documents students should prepare, subject to their individual application requirements."
+    },
+    {
+      type: "subheading",
+      content: "1. Valid Passport"
+    },
+    {
+      type: "paragraph",
+      content:
+        "Your passport is the primary identity and travel document for the application."
+    },
+    {
+      type: "paragraph",
+      content: "Check that:"
+    },
+    {
+      type: "list",
+      items: [
+        "Your passport is valid for the required period.",
+        "Your personal details are consistent across all documents.",
+        "You have sufficient blank pages where required.",
+        "Your passport information matches your university records."
+      ]
+    },
+    {
+      type: "subheading",
+      content: "2. University Admission Letter"
+    },
+    {
+      type: "paragraph",
+      content:
+        "An official admission or mediation document from your Lithuanian educational institution is an essential part of the student residence process."
+    },
+    {
+      type: "paragraph",
+      content:
+        "It helps establish the purpose of your stay and confirms your connection with the academic institution."
+    },
+    {
+      type: "paragraph",
+      content:
+        "Make sure your university has completed the relevant steps in the Lithuanian immigration system, where required."
+    },
+    {
+      type: "subheading",
+      content: "3. Proof of Financial Means"
+    },
+    {
+      type: "paragraph",
+      content:
+        "Students must demonstrate that they have sufficient financial resources to support themselves during their stay in Lithuania."
+    },
+    {
+      type: "paragraph",
+      content:
+        "Depending on the applicable requirements, supporting evidence may include:"
+    },
+    {
+      type: "list",
+      items: [
+        "Recent bank statements.",
+        "Sponsorship documents from parents or guardians.",
+        "Sponsor's financial statements.",
+        "Scholarship confirmation.",
+        "Other accepted proof of financial support."
+      ]
+    },
+    {
+      type: "paragraph",
+      content:
+        "The required financial amount can change. Students should check the official requirements applicable at the time of submission rather than relying on outdated figures."
+    },
+    {
+      type: "subheading",
+      content: "4. Health Insurance"
+    },
+    {
+      type: "paragraph",
+      content:
+        "Valid health insurance is another important consideration for international students."
+    },
+    {
+      type: "paragraph",
+      content:
+        "Your insurance should meet the conditions applicable to your residence application and cover the required period."
+    },
+    {
+      type: "paragraph",
+      content:
+        "Before purchasing a policy, confirm its coverage, validity and acceptance with the relevant authorities or university."
+    },
+    {
+      type: "subheading",
+      content: "5. Accommodation Details"
+    },
+    {
+      type: "paragraph",
+      content:
+        "You may be asked to provide information or supporting documents regarding your place of residence in Lithuania."
+    },
+    {
+      type: "paragraph",
+      content: "Depending on the circumstances, this could include:"
+    },
+    {
+      type: "list",
+      items: [
+        "University hostel confirmation.",
+        "Rental agreement.",
+        "Accommodation confirmation from a recognised provider.",
+        "Other accepted proof of residence."
+      ]
+    },
+    {
+      type: "paragraph",
+      content:
+        "Make sure the address and accommodation details are accurate."
+    },
+    {
+      type: "subheading",
+      content: "6. Police Clearance Certificate (If Required)"
+    },
+    {
+      type: "paragraph",
+      content:
+        "If the Lithuania PCC requirement applies to your case, arrange the certificate through the appropriate Indian authority."
+    },
+    {
+      type: "paragraph",
+      content:
+        "Check whether apostille, translation or any additional authentication is required before submitting it."
+    },
+    {
+      type: "subheading",
+      content: "7. Application and Supporting Documents"
+    },
+    {
+      type: "paragraph",
+      content:
+        "Other documents may be required depending on your application category and individual circumstances. These can include:"
+    },
+    {
+      type: "list",
+      items: [
+        "Completed electronic application.",
+        "Biometric information.",
+        "Proof of payment of the applicable state fee.",
+        "Passport-size photograph, if requested.",
+        "Additional declarations or supporting evidence."
+      ]
+    },
+    {
+      type: "paragraph",
+      content:
+        "Important: This is a preparation checklist, not a universal list of mandatory documents. The Lithuanian Migration Department's current instructions should always take priority."
+    },
+
+    // Application Process
+    {
+      type: "heading",
+      content:
+        "Lithuania Student TRP 2027: Step-by-Step Application Process"
+    },
+    {
+      type: "paragraph",
+      content:
+        "Once you have secured admission and prepared the required documents, you can move forward with the residence permit application."
+    },
+    {
+      type: "subheading",
+      content: "Step 1: Secure Admission to a Lithuanian University"
+    },
+    {
+      type: "paragraph",
+      content:
+        "The first step is to receive an admission offer from an eligible Lithuanian higher education institution."
+    },
+    {
+      type: "paragraph",
+      content:
+        "Choose a programme that matches your academic qualifications, career interests and future plans."
+    },
+    {
+      type: "subheading",
+      content: "Step 2: Check Your University's Immigration Instructions"
+    },
+    {
+      type: "paragraph",
+      content:
+        "Contact your university's international student department to understand the latest TRP procedure."
+    },
+    {
+      type: "paragraph",
+      content:
+        "Ask whether the institution needs to submit mediation details or complete any formalities through the Lithuanian Migration Information System (MIGRIS)."
+    },
+    {
+      type: "subheading",
+      content: "Step 3: Complete the Online Application"
+    },
+    {
+      type: "paragraph",
+      content:
+        "Applicants generally use the official MIGRIS platform to initiate the relevant residence permit procedure."
+    },
+    {
+      type: "paragraph",
+      content:
+        "Create an account, select the appropriate application category and enter your personal, educational and other required information carefully."
+    },
+    {
+      type: "paragraph",
+      content:
+        "Avoid spelling mistakes and differences between your passport, admission records and application."
+    },
+    {
+      type: "subheading",
+      content: "Step 4: Upload the Required Documents"
+    },
+    {
+      type: "paragraph",
+      content:
+        "Upload clear and readable copies of the documents requested by the system."
+    },
+    {
+      type: "paragraph",
+      content:
+        "These may include your passport, admission-related information, financial evidence, insurance details and other supporting documents applicable to your case."
+    },
+    {
+      type: "paragraph",
+      content:
+        "If a PCC is requested, ensure that it meets the required authentication and translation conditions."
+    },
+    {
+      type: "subheading",
+      content: "Step 5: Book an Appointment and Submit Biometrics"
+    },
+    {
+      type: "paragraph",
+      content:
+        "Follow the appointment instructions provided through MIGRIS or the relevant authority."
+    },
+    {
+      type: "paragraph",
+      content:
+        "You may need to attend an appointment at the designated Lithuanian Migration Department office or an authorised external service provider, depending on the application route available to you."
+    },
+    {
+      type: "paragraph",
+      content:
+        "Carry the original documents wherever required and complete the biometric formalities."
+    },
+    {
+      type: "subheading",
+      content: "Step 6: Pay the Applicable State Fee"
+    },
+    {
+      type: "paragraph",
+      content:
+        "Pay the relevant residence permit processing fee according to the official instructions."
+    },
+    {
+      type: "paragraph",
+      content:
+        "The fee may differ depending on the processing category and service selected. Check the latest amount before making payment."
+    },
+    {
+      type: "subheading",
+      content: "Step 7: Track Your Application Status"
+    },
+    {
+      type: "paragraph",
+      content:
+        "After submitting your application, monitor its progress through the available official channels."
+    },
+    {
+      type: "paragraph",
+      content:
+        "If the authorities request additional documents or clarification, respond within the specified deadline."
+    },
+    {
+      type: "subheading",
+      content: "Step 8: Receive Your Residence Permit"
+    },
+    {
+      type: "paragraph",
+      content:
+        "Once your application is approved, follow the instructions for receiving your residence permit."
+    },
+    {
+      type: "paragraph",
+      content:
+        "Check the personal details and validity dates on the issued document. If you notice an error, contact the relevant authority."
+    },
+
+    // Common Mistakes
+    {
+      type: "heading",
+      content:
+        "Common Mistakes to Avoid During the Lithuania TRP Application"
+    },
+    {
+      type: "paragraph",
+      content:
+        "Even a well-prepared student can face unnecessary delays because of small documentation mistakes."
+    },
+    {
+      type: "paragraph",
+      content: "Here are some common issues to avoid:"
+    },
+    {
+      type: "list",
+      items: [
+        {
+          title: "1. Submitting Incomplete Documents",
+          content:
+            "Check every requirement before submitting your application."
+        },
+        {
+          title: "2. Ignoring PCC Instructions",
+          content:
+            "Do not assume that a PCC is always mandatory or never required. Confirm the rule applicable to your case."
+        },
+        {
+          title: "3. Providing Inconsistent Information",
+          content:
+            "Your name, date of birth, passport number and educational details should match across documents."
+        },
+        {
+          title: "4. Using Outdated Financial Information",
+          content:
+            "Check the current financial requirements instead of following old online guides."
+        },
+        {
+          title: "5. Delaying the Application",
+          content:
+            "Start preparing your paperwork well before your intended travel date."
+        },
+        {
+          title: "6. Ignoring University Instructions",
+          content:
+            "Your university's international office can help clarify admission-related immigration formalities."
+        }
+      ]
+    },
+
+    // Why Choose Lithuania
+    {
+      type: "heading",
+      content: "Why Choose Lithuania for Higher Education in 2027?"
+    },
+    {
+      type: "paragraph",
+      content:
+        "Lithuania has become an option worth exploring for Indian students interested in European higher education."
+    },
+    {
+      type: "paragraph",
+      content:
+        "The country offers a range of academic programmes, international learning environments and opportunities to experience European culture."
+    },
+    {
+      type: "paragraph",
+      content: "Some reasons students consider Lithuania include:"
+    },
+    {
+      type: "list",
+      items: [
+        {
+          title: "English-Taught Programmes",
+          content:
+            "Several universities offer courses in English across different academic fields."
+        },
+        {
+          title: "Recognised Higher Education Institutions",
+          content:
+            "Students can explore universities offering programmes in technology, business, engineering, health sciences and other disciplines."
+        },
+        {
+          title: "European Exposure",
+          content:
+            "Studying in Lithuania provides an opportunity to experience an international academic environment."
+        },
+        {
+          title: "Student-Friendly Cities",
+          content:
+            "Vilnius, Kaunas and other student destinations offer different living and learning experiences."
+        },
+        {
+          title: "Career Development",
+          content:
+            "Students can explore internships and employment opportunities subject to applicable study and immigration rules."
+        }
+      ]
+    },
+    {
+      type: "paragraph",
+      content:
+        "Before selecting a university, compare tuition fees, programme structure, admission criteria, accommodation costs and career opportunities."
+    },
+
+    // Study Abroad Consultancy
+    {
+      type: "heading",
+      content: "How Can a Lithuania Study Abroad Consultancy Help?"
+    },
+    {
+      type: "paragraph",
+      content:
+        "The admission and immigration process involves several steps, from choosing a university to preparing documents and completing the residence permit formalities."
+    },
+    {
+      type: "paragraph",
+      content:
+        "Working with a reliable Lithuania study abroad consultancy can help students understand these stages and organise their applications more effectively."
+    },
+    {
+      type: "paragraph",
+      content:
+        "A professional study abroad consultancy can assist with:"
+    },
+    {
+      type: "list",
+      items: [
+        "University and course selection based on academic qualifications.",
+        "Understanding admission requirements.",
+        "Application preparation and submission guidance.",
+        "Assistance with document checklists.",
+        "IELTS and alternative English proficiency guidance, where accepted.",
+        "Understanding the Lithuania student TRP process.",
+        "Guidance on PCC and other supporting documents.",
+        "Pre-departure preparation."
+      ]
+    },
+    {
+      type: "paragraph",
+      content:
+        "Indo-European Study Abroad Consultancy helps students explore European education opportunities through counselling and application guidance. If you are planning to study in Lithuania, professional guidance can help you understand the process and prepare for your next academic step."
+    }
+  ],
+
+  faqs: [
+    {
+      question: "What is a Lithuania student TRP?",
+      answer:
+        "A Lithuania student TRP is a Temporary Residence Permit that allows eligible international students to legally reside in Lithuania for their education for the approved period."
+    },
+    {
+      question:
+        "Is PCC mandatory for a Lithuania student TRP in 2027?",
+      answer:
+        "The Lithuania PCC requirement depends on the applicable immigration rules and individual circumstances. Students should confirm whether a Police Clearance Certificate is required for their specific application."
+    },
+    {
+      question: "How can Indian students apply for a PCC?",
+      answer:
+        "Indian students can generally apply for a Police Clearance Certificate through the official Passport Seva portal or an authorised Passport Office, following the applicable verification procedure."
+    },
+    {
+      question: "What are the main Lithuania TRP documents?",
+      answer:
+        "Commonly relevant documents include a valid passport, university admission or mediation details, financial proof, health insurance, accommodation information and biometric details. A PCC and other documents may also be required depending on the case."
+    },
+    {
+      question:
+        "Where can I apply for a Lithuania Temporary Residence Permit?",
+      answer:
+        "Eligible applicants generally initiate their application through the Lithuanian Migration Information System (MIGRIS) and follow the appointment and submission instructions provided by the relevant authorities."
+    }
+  ]
+},
+{
+  id: 17,
+  title: "Affordable Universities in Lithuania: Top Options for International Students in 2027",
+  slug: "affordable-universities-in-lithuania-2027",
+  metaTitle: "Affordable Universities in Lithuania 2027: Fees & Top Options",
+  metaDescription:
+    "Explore affordable universities in Lithuania for 2027. Compare tuition fees, cost of living, admission requirements and budget-friendly study options for Indian students.",
+  keywords: [
+    "Affordable Universities in Lithuania",
+    "Study in Lithuania 2027",
+    "Lithuania Tuition Fees",
+    "Lithuania Universities",
+    "Cost of Living in Lithuania",
+    "Bachelor in Lithuania",
+    "Lithuania Universities for Indian Students",
+    "Study in Lithuania After 12th",
+    "Lithuania Scholarships"
+  ],
+  image: "/images/blogs/affordable-universities-in-lithuania-2027.webp",
+  category: "Study in Lithuania",
+  publishDate: "05-12-2026",
+  readingTime: "7 min read",
+
+  sections: [
+    {
+      type: "paragraph",
+      content:
+        "Studying abroad does not always mean spending a fortune. If you are planning to pursue higher education in Europe without putting too much pressure on your budget, Lithuania is worth considering. The country offers internationally recognised degrees, English-taught programmes, modern learning facilities, and comparatively affordable education options."
+    },
+    {
+      type: "paragraph",
+      content:
+        "For Indian students, choosing among the affordable universities in Lithuania can make studying in Europe more financially manageable. From business and management to engineering, IT, and healthcare, Lithuanian institutions offer a variety of academic opportunities at different tuition levels."
+    },
+    {
+      type: "paragraph",
+      content:
+        "But which universities offer good education at reasonable fees? What should you expect to spend on accommodation, food, and other essentials? Let's explore the options and understand how you can plan your study abroad journey wisely."
+    },
+    {
+      type: "heading",
+      content: "Why Choose Lithuania for Affordable Higher Education?"
+    },
+    {
+      type: "paragraph",
+      content:
+        "Lithuania has become an attractive destination for international students looking for quality education at reasonable costs. Compared with several popular Western European study destinations, it can offer a more budget-friendly academic experience."
+    },
+    {
+      type: "paragraph",
+      content: "Here are some reasons why students consider Lithuania:"
+    },
+    {
+      type: "list",
+      items: [
+        {
+          title: "Affordable Education",
+          content:
+            "Many bachelor's and master's programmes have competitive tuition fees."
+        },
+        {
+          title: "English-Taught Programmes",
+          content:
+            "International students can choose from a wide range of courses taught in English."
+        },
+        {
+          title: "European Degree",
+          content:
+            "Students can earn recognised qualifications within the European higher education system."
+        },
+        {
+          title: "Student-Friendly Cities",
+          content:
+            "Vilnius, Kaunas, and Klaipėda offer different lifestyles and accommodation options."
+        },
+        {
+          title: "Career Opportunities",
+          content:
+            "Students can explore internships, practical learning, and employment opportunities depending on their qualifications and applicable work regulations."
+        }
+      ]
+    },
+    {
+      type: "heading",
+      content:
+        "Top Affordable Universities in Lithuania for International Students"
+    },
+    {
+      type: "paragraph",
+      content:
+        "Finding the right university is about more than selecting the lowest tuition fee. Course quality, programme structure, location, scholarships, and career opportunities should also influence your decision."
+    },
+    {
+      type: "paragraph",
+      content:
+        "Here are some Lithuanian universities and higher education institutions worth exploring."
+    },
+    {
+      type: "subheading",
+      content: "1. Kaunas University of Technology (KTU)"
+    },
+    {
+      type: "paragraph",
+      content:
+        "Kaunas University of Technology is a popular choice for students interested in technology, engineering, business, and scientific studies. The university offers a variety of international programmes and focuses on practical learning and research."
+    },
+    {
+      type: "paragraph",
+      content:
+        "Students considering engineering, IT, economics, and business-related bachelor's programmes can explore KTU."
+    },
+    {
+      type: "paragraph",
+      content:
+        "For the 2026–2027 academic year, its published bachelor's tuition fees include approximately:"
+    },
+    {
+      type: "list",
+      items: [
+        "Business and social sciences: €3,250 per year",
+        "Engineering, technology, and IT-related fields: €4,201 per year",
+        "Architecture: €5,676 per year"
+      ]
+    },
+    {
+      type: "subheading",
+      content: "2. Vilnius Gediminas Technical University (VILNIUS TECH)"
+    },
+    {
+      type: "paragraph",
+      content:
+        "VILNIUS TECH is another option for students interested in engineering, architecture, business, transport, and information technology. It combines academic learning with practical and research-oriented education."
+    },
+    {
+      type: "paragraph",
+      content:
+        "The university offers several English-taught programmes for international applicants."
+    },
+    {
+      type: "paragraph",
+      content:
+        "Its published 2027–2028 non-EU bachelor's tuition fees include approximately €3,600 for Port and Shipping Engineering Management and €3,950 for selected business programmes. Fees for engineering and other specialised courses may be higher."
+    },
+
+    // VMU
+    {
+      type: "subheading",
+      content: "3. Vytautas Magnus University (VMU)"
+    },
+    {
+      type: "paragraph",
+      content:
+        "Vytautas Magnus University, located in Kaunas, offers programmes across different academic disciplines, including social sciences, business, humanities, and natural sciences."
+    },
+    {
+      type: "paragraph",
+      content:
+        "The university is known for its broad academic approach and international learning environment. Students looking for business, communication, social science, and other interdisciplinary programmes can explore its course options."
+    },
+    {
+      type: "paragraph",
+      content:
+        "Tuition fees depend on the selected programme and degree level, so students should check the official fee structure before applying."
+    },
+
+    // MRU
+    {
+      type: "subheading",
+      content: "4. Mykolas Romeris University (MRU)"
+    },
+    {
+      type: "paragraph",
+      content:
+        "Mykolas Romeris University is worth considering for students interested in law, business management, communication, psychology, and social sciences."
+    },
+    {
+      type: "paragraph",
+      content:
+        "The university provides international study opportunities and English-taught programmes. It can be a suitable option for students who want to explore professional and career-focused academic pathways."
+    },
+    {
+      type: "paragraph",
+      content:
+        "Before making a decision, compare the tuition fee, programme duration, and admission requirements for your chosen course."
+    },
+
+    // LSMU
+    {
+      type: "subheading",
+      content: "5. Lithuanian University of Health Sciences (LSMU)"
+    },
+    {
+      type: "paragraph",
+      content:
+        "Students interested in healthcare and medical education can consider the Lithuanian University of Health Sciences."
+    },
+    {
+      type: "paragraph",
+      content:
+        "The university offers programmes in nursing, physiotherapy, occupational therapy, health psychology, medicine, dentistry, and other health-related fields."
+    },
+    {
+      type: "paragraph",
+      content:
+        "For the 2026–2027 academic year, several bachelor's programmes, including nursing and physiotherapy, have annual tuition fees of approximately €4,201–€4,300. Medical and dentistry programmes have significantly higher fees."
+    },
+
+    // Tuition Fees
+    {
+      type: "heading",
+      content: "Lithuania Tuition Fees: How Much Does It Cost to Study?"
+    },
+    {
+      type: "paragraph",
+      content:
+        "Understanding Lithuania tuition fees is an important part of planning your international education. The actual amount depends on your university, course, academic level, and specialisation."
+    },
+    {
+      type: "paragraph",
+      content:
+        "Generally, bachelor's programmes are more affordable than specialised medical and professional courses."
+    },
+    {
+      type: "paragraph",
+      content: "Here is an approximate overview:"
+    },
+    {
+      type: "table",
+      title: "Average Annual Tuition Fees in Lithuania",
+      content: [
+        {
+          type: "row",
+          items: ["Study Level", "Average Annual Tuition Fees"]
+        },
+        {
+          type: "row",
+          items: ["Bachelor's degree", "€2,500–€5,000"]
+        },
+        {
+          type: "row",
+          items: ["Master's degree", "€3,000–€7,000"]
+        },
+        {
+          type: "row",
+          items: ["Medical and specialised programmes", "Can exceed €10,000"]
+        }
+      ]
+    },
+    {
+      type: "paragraph",
+      content:
+        "These are indicative budgeting ranges rather than fixed national fees. The European Education Area lists average tuition starting from €1,300 per year for bachelor's studies and €2,300 for master's studies. Individual English-taught international programmes may cost more."
+    },
+    {
+      type: "paragraph",
+      content:
+        "Students should also check scholarship opportunities offered by universities and relevant Lithuanian authorities to reduce their education expenses."
+    },
+
+    // Cost of Living
+    {
+      type: "heading",
+      content: "Lithuania Cost of Living for International Students"
+    },
+    {
+      type: "paragraph",
+      content:
+        "Tuition fees are only one part of your study abroad budget. Accommodation, food, transportation, study materials, and personal expenses also need to be considered."
+    },
+    {
+      type: "paragraph",
+      content:
+        "The Lithuania cost of living is generally considered manageable compared with several other European destinations. According to the European Education Area, international students can expect monthly living expenses of approximately €500–€800, depending on their lifestyle and location."
+    },
+    {
+      type: "paragraph",
+      content: "Here is an estimated monthly budget:"
+    },
+    {
+      type: "table",
+      title: "Estimated Monthly Cost of Living in Lithuania",
+      content: [
+        {
+          type: "row",
+          items: ["Expense", "Approximate Monthly Cost"]
+        },
+        {
+          type: "row",
+          items: ["Accommodation", "€150–€350"]
+        },
+        {
+          type: "row",
+          items: ["Food and groceries", "€150–€200"]
+        },
+        {
+          type: "row",
+          items: ["Transportation", "€20–€40"]
+        },
+        {
+          type: "row",
+          items: ["Mobile and internet", "€10–€20"]
+        },
+        {
+          type: "row",
+          items: ["Personal expenses", "€50–€100"]
+        },
+        {
+          type: "row",
+          items: ["Total", "€380–€710"]
+        }
+      ]
+    },
+    {
+      type: "paragraph",
+      content:
+        "These figures are indicative estimates, and actual expenses may vary. Private accommodation in central areas can cost more, while university dormitories and shared apartments may help students save money."
+    },
+
+    // Bachelor in Lithuania
+    {
+      type: "heading",
+      content: "Bachelor in Lithuania: Affordable Study Options After Class 12"
+    },
+    {
+      type: "paragraph",
+      content:
+        "Planning to study in Europe after completing Class 12? A bachelor in Lithuania can be an interesting option for Indian students who want to begin their international education at an affordable cost."
+    },
+    {
+      type: "paragraph",
+      content:
+        "Lithuanian universities offer bachelor's programmes in several academic areas, including:"
+    },
+    {
+      type: "list",
+      items: [
+        "Business Administration and Management",
+        "Computer Science and Information Technology",
+        "Mechanical and Civil Engineering",
+        "International Business",
+        "Economics and Finance",
+        "Communication and Social Sciences",
+        "Healthcare and Life Sciences"
+      ]
+    },
+    {
+      type: "paragraph",
+      content:
+        "Most bachelor's degrees take around three to four years to complete, depending on the programme and institution."
+    },
+
+    // Admission Requirements
+    {
+      type: "subheading",
+      content: "Basic Admission Requirements"
+    },
+    {
+      type: "paragraph",
+      content:
+        "Although requirements vary between universities, international applicants generally need:"
+    },
+    {
+      type: "list",
+      items: [
+        "Class 12 completion certificate from a recognised board.",
+        "Academic transcripts and mark sheets.",
+        "Valid passport.",
+        "English language proficiency proof, such as IELTS or another accepted qualification, if required.",
+        "Statement of purpose or motivation letter, where applicable.",
+        "Additional documents required by the selected university."
+      ]
+    },
+    {
+      type: "paragraph",
+      content:
+        "Students should always check the specific admission criteria of their chosen programme before submitting an application."
+    },
+
+    // Tips to Save Money
+    {
+      type: "heading",
+      content: "Tips to Make Your Education in Lithuania More Affordable"
+    },
+    {
+      type: "paragraph",
+      content:
+        "Want to manage your study abroad expenses without compromising on education? A few smart decisions can make a significant difference."
+    },
+    {
+      type: "subheading",
+      content: "1. Compare Universities Before Applying"
+    },
+    {
+      type: "paragraph",
+      content:
+        "Do not select a university based only on its reputation. Compare programme fees, accommodation facilities, scholarships, and additional charges."
+    },
+    {
+      type: "subheading",
+      content: "2. Look for Scholarships"
+    },
+    {
+      type: "paragraph",
+      content:
+        "Explore university-specific grants, merit-based scholarships, and eligible Lithuanian scholarship opportunities. These can help reduce your overall education expenses."
+    },
+    {
+      type: "subheading",
+      content: "3. Choose Student Accommodation"
+    },
+    {
+      type: "paragraph",
+      content:
+        "University dormitories and shared apartments can be more economical than renting a private apartment."
+    },
+    {
+      type: "subheading",
+      content: "4. Plan Your Monthly Budget"
+    },
+    {
+      type: "paragraph",
+      content:
+        "Keep track of your food, travel, accommodation, and personal expenses. A realistic budget can help you avoid unnecessary spending."
+    },
+    {
+      type: "subheading",
+      content: "5. Apply Early"
+    },
+    {
+      type: "paragraph",
+      content:
+        "Starting your application process early gives you more time to compare universities, arrange documents, and explore available funding opportunities."
+    },
+
+    // Study Abroad Consultant
+    {
+      type: "heading",
+      content: "How Can a Lithuania Study Abroad Consultant Help?"
+    },
+    {
+      type: "paragraph",
+      content:
+        "Choosing between universities, understanding admission requirements, and preparing application documents can feel confusing, especially when you are applying to another country for the first time."
+    },
+    {
+      type: "paragraph",
+      content:
+        "A reliable Lithuania study abroad consultant can help you explore suitable universities based on your academic background, budget, and career interests."
+    },
+    {
+      type: "paragraph",
+      content: "Professional guidance may include:"
+    },
+    {
+      type: "list",
+      items: [
+        "University and course selection.",
+        "Admission eligibility assessment.",
+        "Application and documentation assistance.",
+        "Scholarship guidance.",
+        "Student visa and residence permit documentation support.",
+        "Pre-departure guidance."
+      ]
+    },
+    {
+      type: "paragraph",
+      content:
+        "Working with experienced study abroad consultants can make the application process more organised and help you understand the different stages of studying in Lithuania."
+    },
+
+    // Final Thoughts
+    {
+      type: "heading",
+      content: "Final Thoughts"
+    },
+    {
+      type: "paragraph",
+      content:
+        "Lithuania offers international students an opportunity to experience European higher education without necessarily choosing an expensive study destination. From KTU and VILNIUS TECH to VMU and MRU, students can explore different academic options according to their interests and budgets."
+    },
+    {
+      type: "paragraph",
+      content:
+        "The key is to compare affordable universities in Lithuania, understand the tuition structure, and calculate your living expenses before making a final decision."
+    },
+    {
+      type: "paragraph",
+      content:
+        "If you are planning to study in Lithuania after Class 12 or pursue a postgraduate degree, start researching your options early. The right university, course, and financial plan can make your international education journey much smoother."
+    }
+  ],
+
+  faqs: [
+    {
+      question:
+        "Which are the most affordable universities in Lithuania for international students?",
+      answer:
+        "KTU, VILNIUS TECH, Vytautas Magnus University, and Mykolas Romeris University are some institutions worth exploring for comparatively affordable programmes. Actual fees depend on the selected course."
+    },
+    {
+      question:
+        "What are the average Lithuania tuition fees for bachelor's programmes?",
+      answer:
+        "Bachelor's tuition fees vary by institution and subject. A general planning range is approximately €2,500–€5,000 per year, although some programmes may cost less or considerably more."
+    },
+    {
+      question:
+        "What is the Lithuania cost of living for Indian students?",
+      answer:
+        "International students should generally budget around €500–€800 per month for accommodation, food, transportation, and personal expenses."
+    },
+    {
+      question:
+        "Can Indian students pursue a bachelor in Lithuania after Class 12?",
+      answer:
+        "Yes. Indian students who meet the academic, language, and programme-specific admission requirements can apply for bachelor's programmes in Lithuania."
+    },
+    {
+      question:
+        "Are scholarships available at affordable universities in Lithuania?",
+      answer:
+        "Yes. Some Lithuanian universities offer merit-based scholarships, tuition discounts, and other financial assistance. Availability and eligibility depend on the institution and programme."
+    }
+  ]
+}
 ];

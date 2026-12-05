@@ -238,27 +238,39 @@ export default async function BlogPage({ params }) {
           );
         }
 
-      if (section.type === "list") {
-        return (
-          <ul
-            key={index}
-            className="mt-5 space-y-3 rounded-2xl bg-[#048D4E]/5 p-5"
-          >
-            {section.items.map((item, itemIndex) => (
-              <li
-                key={itemIndex}
-                className="flex items-start gap-3 text-gray-700 font-inter"
-              >
-                <span className="mt-2 h-2 w-2 rounded-full bg-[#FFB81C]" />
+        if (section.type === "list") {
+          return (
+            <ul
+              key={index}
+              className="mt-5 space-y-3 rounded-2xl bg-[#048D4E]/5 p-5"
+            >
+              {section.items.map((item, itemIndex) => (
+                <li
+                  key={itemIndex}
+                  className="flex items-start gap-3 font-inter text-gray-700"
+                >
+                  <span className="mt-2 h-2 w-2 shrink-0 rounded-full bg-[#FFB81C]" />
 
-                <span className="leading-7">
-                  {item}
-                </span>
-              </li>
-            ))}
-          </ul>
-        );
-      }
+                  <span className="leading-7">
+                    {typeof item === "string" ? (
+                      item
+                    ) : (
+                      <>
+                        {item.title && (
+                          <strong className="font-semibold text-gray-900">
+                            {item.title}
+                            {item.content ? " – " : ""}
+                          </strong>
+                        )}
+                        {item.content}
+                      </>
+                    )}
+                  </span>
+                </li>
+              ))}
+            </ul>
+          );
+        }
 
       return null;
     })}
@@ -267,11 +279,10 @@ export default async function BlogPage({ params }) {
           <h2 className="mt-10 text-2xl md:text-3xl font-semibold font-aino text-[#048D4E]">
             FAQs
           </h2>
-
           {blog.faqs.map((faq, index) => (
             <div key={index} className="mt-4">
               <h3 className="font-semibold font-roboto">
-                {faq.question}
+                {`Q.${index + 1} `}{faq.question}
               </h3>
 
               <p className="font-inter text-justify">
@@ -280,7 +291,6 @@ export default async function BlogPage({ params }) {
             </div>
           ))}
         </div>
-
       </div>
     </section>
       <Script

@@ -75,7 +75,7 @@ const HomeClient = () => {
                <div className="relative z-3 flex justify-center items-center flex-col gap-5 px-4 py-6">
                <h4 className="text-white text-2xl md:text-2xl font-aino">Bachelor's</h4>
                <p className="text-white text-sm md:text-md text-center">Bachelor’s programs in Lithuania offer internationally recognised degrees, affordable tuition, and strong academic foundation for global career opportunities.</p>
-               <Link className="text-white px-6 py-2 rounded-full border border-white text-md md:text-base hover:bg-white hover:text-primary duration-300 ease-in-out" href={'/study/programmes/bachelors'}>Learn More <FaArrowRightLong className="size-5 inline-block"/></Link>
+               <Link className="text-white px-6 py-2 rounded-full border border-white text-md md:text-base hover:bg-white hover:text-primary duration-300 ease-in-out" href={'/study/bachelors'}>Learn More <FaArrowRightLong className="size-5 inline-block"/></Link>
                </div>
             </div>
             <div className="absolute z-2 bottom-0 bg-linear-to-t from-primary via-primary to-tertiary/10 w-full h-full" />
@@ -86,7 +86,7 @@ const HomeClient = () => {
                <div className="relative z-3 flex justify-center items-center flex-col gap-5 px-4 py-6">
                <h4 className="text-white text-lg md:text-2xl font-aino">Master's</h4>
                <p className="text-white text-sm md:text-md text-center">Master’s programs in Lithuania provide advanced knowledge, research opportunities, and industry-focused learning for better international career growth.</p>
-               <Link className="text-white px-6 py-2 rounded-full border border-white text-md md:text-base hover:bg-white hover:text-tertiary duration-300 ease-in-out" href={'/study/programmes/masters'}>Learn More <FaArrowRightLong className="size-5 inline-block"/></Link>
+               <Link className="text-white px-6 py-2 rounded-full border border-white text-md md:text-base hover:bg-white hover:text-tertiary duration-300 ease-in-out" href={'/study/masters'}>Learn More <FaArrowRightLong className="size-5 inline-block"/></Link>
                </div>
             </div>
             <div className="absolute z-2 bottom-0 bg-linear-to-t from-tertiary via-tertiary to-tertiary/10 w-full h-full" />
@@ -97,7 +97,7 @@ const HomeClient = () => {
                <div className="relative z-3 flex justify-center items-center flex-col gap-5 px-4 py-6">
                <h4 className="text-white text-lg md:text-2xl font-aino">PhD</h4>
                <p className="text-white text-sm md:text-md text-center">PhD programs in Lithuania focus on research excellence, academic innovation, and expert guidance in specialised fields across Europe.</p>
-               <Link className="text-white px-6 py-2 rounded-full border border-white text-md md:text-base hover:bg-white hover:text-primary duration-300 ease-in-out" href={'/study/programmes/phd'}>Learn More <FaArrowRightLong className="size-5 inline-block"/></Link>
+               <Link className="text-white px-6 py-2 rounded-full border border-white text-md md:text-base hover:bg-white hover:text-primary duration-300 ease-in-out" href={'/study/phd'}>Learn More <FaArrowRightLong className="size-5 inline-block"/></Link>
                </div>
             </div>
             <div className="absolute z-2 bottom-0 bg-linear-to-t from-primary via-primary to-tertiary/10 w-full h-full" />
@@ -108,7 +108,7 @@ const HomeClient = () => {
                <div className="relative z-3 flex justify-center items-center flex-col gap-5 px-4 py-6">
                <h4 className="text-white text-lg md:text-2xl font-aino">All Programmes</h4>
                <p className="text-white text-sm md:text-md text-center">Study Programmes in Lithuania offer students from abroad education that not only meets international standards but also helps students to learn through practice as well as in future job ​‍​‌‍​‍‌opportunities.</p>
-               <Link className="text-white px-6 py-2 rounded-full border border-white text-md md:text-base hover:bg-white hover:text-tertiary duration-300 ease-in-out" href={'/study/programmes/short-courses'}>Learn More <FaArrowRightLong className="size-5 inline-block"/></Link>
+               <Link className="text-white px-6 py-2 rounded-full border border-white text-md md:text-base hover:bg-white hover:text-tertiary duration-300 ease-in-out" href={'/study/short-courses'}>Learn More <FaArrowRightLong className="size-5 inline-block"/></Link>
             </div>
             </div>
             <div className="absolute z-2 bottom-0 bg-linear-to-t from-tertiary via-tertiary to-tertiary/10 w-full h-full" />
