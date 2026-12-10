@@ -7950,5 +7950,771 @@ export const blogs = [
         "Yes. Some Lithuanian universities offer merit-based scholarships, tuition discounts, and other financial assistance. Availability and eligibility depend on the institution and programme."
     }
   ]
+},
+{
+  id: 18,
+  title: "Can You Study in Lithuania Without IELTS in 2027? 6 Universities to Explore",
+  slug: "study-in-lithuania-without-ielts-2027",
+  metaTitle: "Study in Lithuania Without IELTS 2027 | 6 Universities",
+  metaDescription:
+    "Explore 6 universities in Lithuania without IELTS in 2027. Learn about MOI certificates, admission requirements, tuition fees, student visas and application process.",
+  keywords: [
+  "Study in Lithuania without IELTS",
+  "Study in Lithuania 2027",
+  "Lithuania without IELTS for Indian students",
+  "Lithuania universities without IELTS",
+  "Lithuania IELTS waiver universities",
+  "Study in Lithuania with MOI certificate",
+  "Lithuania MOI acceptance",
+  "Lithuania September 2027 intake",
+  "Lithuania admission without IELTS",
+  "Study in Lithuania after 12th without IELTS",
+  "Masters in Lithuania without IELTS",
+  "Bachelor's in Lithuania without IELTS",
+  "Lithuania student visa without IELTS",
+  "Lithuania university admission requirements",
+  "Lithuania tuition fees for Indian students",
+  "Affordable universities in Lithuania",
+  "English taught programmes in Lithuania",
+  "Kaunas University of Technology admission",
+  "Vilnius University admission",
+  "Vytautas Magnus University admission",
+  "VILNIUS TECH admission",
+  "SMK University of Applied Social Sciences",
+  "Study in Europe without IELTS",
+  "Lithuania study visa 2027"
+  ],
+  image: "/images/blogs/study-in-lithuania-without-ielts-2027.webp",
+  category: "Study in Lithuania",
+  publishDate: "10-12-2026",
+  readingTime: "9 min read",
+
+  sections: [
+    {
+      type: "paragraph",
+      content:
+        "Want to study in Europe but don't want IELTS to become a roadblock? Here's some good news: you may be able to pursue higher education in Lithuania without taking the IELTS exam."
+    },
+    {
+      type: "paragraph",
+      content:
+        "Lithuania is becoming an attractive destination for Indian students looking for European degrees, English-taught programmes and comparatively affordable education. Whether you're planning a bachelor's degree after Class 12 or a master's degree after graduation, several Lithuanian universities offer alternative ways to demonstrate your English proficiency."
+    },
+    {
+      type: "paragraph",
+      content:
+        "These alternatives may include a Medium of Instruction (MOI) certificate, previous English-medium education, other recognised language tests or a university's own English assessment."
+    },
+    {
+      type: "paragraph",
+      content:
+        "But here's something important: not every Lithuanian university offers an IELTS waiver, and an MOI certificate is not automatically accepted everywhere."
+    },
+    {
+      type: "paragraph",
+      content:
+        "So, if you're planning to study in Lithuania without IELTS in 2027, let's explore six universities, admission requirements, MOI options, tuition fees and everything else you should know before applying."
+    },
+    {
+      type: "heading",
+      content: "1. Is It Really Possible to Study in Lithuania Without IELTS in 2027?"
+    },
+    {
+      type: "paragraph",
+      content:
+        "Yes! Indian students can apply to selected Lithuanian universities without submitting an IELTS score, provided they meet the institution's alternative English language requirements."
+    },
+    {
+      type: "paragraph",
+      content: "Instead of IELTS, universities may consider:"
+    },
+    {
+      type: "list",
+      items: [
+        "Medium of Instruction (MOI) certificate from your previous institution.",
+        "Proof that your previous education was completed entirely in English.",
+        "Alternative English language tests such as TOEFL, PTE or Duolingo, where accepted.",
+        "An internal English proficiency test conducted by the university.",
+        "Other officially recognised proof of English proficiency."
+      ]
+    },
+    {
+      type: "paragraph",
+      content:
+        "For example, Vilnius University allows certain applicants whose previous studies were conducted in English to receive an exemption from submitting an English language test score. Similarly, other institutions have their own assessment methods or accept official confirmation of English-medium education."
+    },
+    {
+      type: "paragraph",
+      content:
+        "The best approach is to check the language requirements of your selected programme before submitting an application."
+    },
+    {
+      type: "heading",
+      content: "2. Which 6 Universities in Lithuania Can You Explore Without IELTS?"
+    },
+    {
+      type: "paragraph",
+      content:
+        "If you're searching for Lithuanian universities without IELTS, start by exploring institutions that offer alternative English proficiency options."
+    },
+    {
+      type: "paragraph",
+      content:
+        "Here are six universities and higher education institutions worth considering for the 2027 intake."
+    },
+    {
+      type: "subheading",
+      content: "1. Kaunas University of Technology (KTU)"
+    },
+    {
+      type: "paragraph",
+      content:
+        "Interested in engineering, technology, business or computer science? Kaunas University of Technology is worth exploring."
+    },
+    {
+      type: "paragraph",
+      content:
+        "KTU offers study opportunities across several technical and academic fields. Applicants who don't have an international English language certificate may be able to use the university's alternative English assessment or qualifying previous education documents, subject to its current admission policy."
+    },
+    {
+      type: "subheading",
+      content: "2. Vilnius University"
+    },
+    {
+      type: "paragraph",
+      content:
+        "Vilnius University is one of the institutions Indian students can explore for English-taught bachelor's and master's programmes."
+    },
+    {
+      type: "paragraph",
+      content:
+        "It offers academic opportunities in business, social sciences, humanities, science and several other disciplines."
+    },
+    {
+      type: "paragraph",
+      content:
+        "Students whose previous studies were conducted in English may qualify for an English language test exemption, provided they meet the university's specified conditions."
+    },
+    {
+      type: "subheading",
+      content: "3. Vytautas Magnus University (VMU)"
+    },
+    {
+      type: "paragraph",
+      content:
+        "Looking for programmes in business, management, social sciences or humanities? Vytautas Magnus University is another option."
+    },
+    {
+      type: "paragraph",
+      content:
+        "VMU offers study opportunities across various academic fields. Students with previous English-medium education may qualify for an English test exemption by submitting the required official documentation."
+    },
+    {
+      type: "subheading",
+      content: "4. Vilnius Gediminas Technical University (VILNIUS TECH)"
+    },
+    {
+      type: "paragraph",
+      content:
+        "If engineering, architecture, information technology or business interests you, VILNIUS TECH deserves a place on your shortlist."
+    },
+    {
+      type: "paragraph",
+      content:
+        "The university offers programmes in several technical and professional fields."
+    },
+    {
+      type: "paragraph",
+      content:
+        "Applicants with previous education in English may qualify for an exemption if they provide acceptable supporting documents and meet the programme-specific requirements."
+    },
+    {
+      type: "subheading",
+      content: "5. Klaipeda State University of Applied Social Sciences (KVK)"
+    },
+    {
+      type: "paragraph",
+      content:
+        "Prefer practical and career-oriented education? Klaipeda State University of Applied Social Sciences is worth checking out."
+    },
+    {
+      type: "paragraph",
+      content:
+        "KVK offers professionally oriented study programmes in areas such as management, finance, tourism and healthcare."
+    },
+    {
+      type: "paragraph",
+      content:
+        "The institution accepts official confirmation of English as the medium of instruction in previous studies as an exemption from its English examination certificate requirement, subject to its admission conditions."
+    },
+    {
+      type: "subheading",
+      content: "6. SMK University of Applied Social Sciences"
+    },
+    {
+      type: "paragraph",
+      content:
+        "SMK University of Applied Social Sciences is another institution Indian students can explore."
+    },
+    {
+      type: "paragraph",
+      content:
+        "Students interested in business, management, communication and other applied study fields can check its programme options."
+    },
+    {
+      type: "paragraph",
+      content:
+        "The university offers alternative ways of demonstrating English proficiency, including university-specific assessment options and qualifying English-medium education documents."
+    },
+    {
+      type: "paragraph",
+      content:
+        "Important: These institutions do not provide a blanket IELTS waiver for every applicant or course. Always confirm the latest 2027 programme-specific language requirements directly with the university's admissions team."
+    },
+    {
+      type: "heading",
+      content: "3. Can You Study in Lithuania Without IELTS After 12th?"
+    },
+    {
+      type: "paragraph",
+      content:
+        "Yes! Indian students can explore bachelor's programmes in Lithuania after completing Class 12 without IELTS, provided their selected university accepts an alternative method of English proficiency assessment."
+    },
+    {
+      type: "paragraph",
+      content:
+        "If you're planning to study in Lithuania after 12th without IELTS, here are a few things to consider:"
+    },
+    {
+      type: "list",
+      items: [
+        "You must have completed Class 12 from a recognised educational board.",
+        "Your academic qualifications must meet the university's entry requirements.",
+        "You may need to submit an MOI certificate if the institution accepts it.",
+        "Some universities may require an internal English test or another recognised qualification.",
+        "Certain programmes may have additional subject-specific requirements."
+      ]
+    },
+    {
+      type: "paragraph",
+      content: "Popular undergraduate study areas include:"
+    },
+    {
+      type: "list",
+      items: [
+        "Business Administration",
+        "Computer Science",
+        "Information Technology",
+        "Engineering",
+        "International Business",
+        "Tourism and Hospitality",
+        "Social Sciences"
+      ]
+    },
+    {
+      type: "paragraph",
+      content:
+        "Remember, an MOI waiver does not mean automatic admission. Your academic performance, subject background and other admission requirements still matter."
+    },
+    {
+      type: "heading",
+      content: "4. Can You Pursue a Master's in Lithuania Without IELTS?"
+    },
+    {
+      type: "paragraph",
+      content:
+        "Absolutely! Students who have completed their bachelor's degree can explore master's programmes without IELTS at institutions that offer suitable English language exemptions."
+    },
+    {
+      type: "paragraph",
+      content:
+        "For applicants planning a master's in Lithuania without IELTS, previous English-medium university education may be particularly helpful."
+    },
+    {
+      type: "paragraph",
+      content: "Depending on the university, you may need to provide:"
+    },
+    {
+      type: "list",
+      items: [
+        "Bachelor's degree certificate.",
+        "Academic transcripts.",
+        "MOI certificate.",
+        "Updated CV.",
+        "Statement of Purpose (SOP).",
+        "Passport copy.",
+        "Additional documents required by the selected programme."
+      ]
+    },
+    {
+      type: "paragraph",
+      content: "Popular master's study areas include:"
+    },
+    {
+      type: "list",
+      items: [
+        "International Business",
+        "Management",
+        "Data Science",
+        "Computer Science",
+        "Engineering",
+        "Finance",
+        "Marketing",
+        "Public Administration"
+      ]
+    },
+    {
+      type: "paragraph",
+      content:
+        "Before applying, confirm whether your previous degree qualifies for an English language exemption. Some universities may accept an MOI certificate, while others may require a recognised test score or their own assessment."
+    },
+    {
+      type: "heading",
+      content: "5. What Is an MOI Certificate and How Can It Help You Skip IELTS?"
+    },
+    {
+      type: "paragraph",
+      content:
+        "MOI stands for Medium of Instruction. It is an official document issued by your school, college or university confirming the language used during your education."
+    },
+    {
+      type: "paragraph",
+      content:
+        "For Indian students, this can be useful if they completed their previous education in English."
+    },
+    {
+      type: "paragraph",
+      content:
+        "For example, if you completed your bachelor's degree entirely in English and now want to pursue a master's programme in Lithuania, you may be able to submit an MOI certificate instead of IELTS if your chosen university accepts it."
+    },
+    {
+      type: "subheading",
+      content: "What Should Your MOI Certificate Include?"
+    },
+    {
+      type: "paragraph",
+      content: "Make sure your certificate contains:"
+    },
+    {
+      type: "list",
+      items: [
+        "Your full name as mentioned in your passport.",
+        "Name of your previous school, college or university.",
+        "Course or qualification completed.",
+        "Duration of your studies.",
+        "Clear confirmation that English was the medium of instruction.",
+        "Official letterhead, authorised signature and institutional stamp."
+      ]
+    },
+    {
+      type: "paragraph",
+      content:
+        "A simple document stating that you know English may not be sufficient. The university needs acceptable proof of your previous education's teaching language."
+    },
+    {
+      type: "paragraph",
+      content:
+        "Pro tip: Ask your previous institution for an MOI certificate early. Getting the document corrected or reissued can take time."
+    },
+    {
+      type: "heading",
+      content: "6. What Are the English Language Requirements in Lithuania?"
+    },
+    {
+      type: "paragraph",
+      content:
+        "Although IELTS is not compulsory at every institution, Lithuanian universities still expect international students to demonstrate sufficient English proficiency."
+    },
+    {
+      type: "paragraph",
+      content:
+        "The required level generally depends on the programme and institution."
+    },
+    {
+      type: "paragraph",
+      content: "Here's a quick overview:"
+    },
+    {
+      type: "table",
+      title: "English Language Alternatives at Lithuanian Universities",
+      content: [
+        {
+          type: "row",
+          items: ["University", "Possible English Language Alternative"]
+        },
+        {
+          type: "row",
+          items: [
+            "Vilnius University",
+            "Exemption for qualifying English-medium previous studies."
+          ]
+        },
+        {
+          type: "row",
+          items: [
+            "Kaunas University of Technology (KTU)",
+            "University English assessment and qualifying previous education evidence."
+          ]
+        },
+        {
+          type: "row",
+          items: [
+            "Vytautas Magnus University (VMU)",
+            "Exemption subject to previous English-medium studies and documentation."
+          ]
+        },
+        {
+          type: "row",
+          items: [
+            "VILNIUS TECH",
+            "Exemption subject to accepted proof of previous English-medium education."
+          ]
+        },
+        {
+          type: "row",
+          items: [
+            "KVK",
+            "Official MOI confirmation or accepted English proficiency certificate."
+          ]
+        },
+        {
+          type: "row",
+          items: [
+            "SMK University of Applied Social Sciences",
+            "Alternative assessment and qualifying English-medium education evidence."
+          ]
+        }
+      ]
+    },
+    {
+      type: "paragraph",
+      content:
+        "Some universities may require B2-level English proficiency, while others may set different standards depending on the course."
+    },
+    {
+      type: "paragraph",
+      content:
+        "Also, remember that an English test exemption is not the same as an exemption from demonstrating English ability. Universities can still assess your communication skills through interviews or internal assessments."
+    },
+    {
+      type: "heading",
+      content: "7. What Is the Cost of Studying in Lithuania Without IELTS?"
+    },
+    {
+      type: "paragraph",
+      content:
+        "Skipping IELTS can help you avoid an additional examination expense, but it does not change your university tuition fees or general living costs."
+    },
+    {
+      type: "paragraph",
+      content:
+        "The cost of studying in Lithuania without IELTS depends mainly on your chosen course, university, accommodation and lifestyle."
+    },
+    {
+      type: "paragraph",
+      content: "Here's an indicative budget to help you plan."
+    },
+    {
+      type: "subheading",
+      content: "Average Tuition Fees"
+    },
+    {
+      type: "table",
+      title: "Average Tuition Fees in Lithuania",
+      content: [
+        {
+          type: "row",
+          items: ["Degree Level", "Approximate Annual Tuition"]
+        },
+        {
+          type: "row",
+          items: ["Bachelor's", "From €1,300"]
+        },
+        {
+          type: "row",
+          items: ["Master's", "From €2,300"]
+        },
+        {
+          type: "row",
+          items: ["Doctoral", "From €8,400"]
+        }
+      ]
+    },
+    {
+      type: "paragraph",
+      content:
+        "These are broad starting figures reported by the European Education Area. Individual programmes can cost considerably more."
+    },
+    {
+      type: "subheading",
+      content: "Monthly Living Expenses"
+    },
+    {
+      type: "paragraph",
+      content:
+        "Students should generally budget around €500–€800 per month for accommodation, food, transport, study materials and personal expenses."
+    },
+    {
+      type: "paragraph",
+      content:
+        "Your actual spending will depend on your accommodation choice and the city where you study."
+    },
+    {
+      type: "subheading",
+      content: "Other Expenses to Consider"
+    },
+    {
+      type: "list",
+      items: [
+        "University application fee.",
+        "Document recognition and translation.",
+        "Health insurance.",
+        "Visa or residence permit charges.",
+        "Flight tickets.",
+        "Initial accommodation expenses."
+      ]
+    },
+    {
+      type: "paragraph",
+      content:
+        "If you're looking for affordable universities in Lithuania, compare the total cost of a programme rather than choosing an institution based only on its lowest tuition fee."
+    },
+    {
+      type: "heading",
+      content: "8. Can You Get a Lithuania Student Visa Without IELTS?"
+    },
+    {
+      type: "paragraph",
+      content:
+        "Yes, an IELTS score is not universally required as a standalone immigration document for every student applying to Lithuania."
+    },
+    {
+      type: "paragraph",
+      content:
+        "However, there's an important difference between university admission requirements and immigration requirements."
+    },
+    {
+      type: "paragraph",
+      content:
+        "Even if your university grants an IELTS waiver, you must still satisfy the applicable visa or temporary residence permit conditions."
+    },
+    {
+      type: "paragraph",
+      content: "You should be prepared with documents such as:"
+    },
+    {
+      type: "list",
+      items: [
+        "Valid passport.",
+        "University admission or enrolment confirmation.",
+        "Proof of sufficient financial resources.",
+        "Health insurance.",
+        "Accommodation details, where required.",
+        "Required immigration application documents.",
+        "Other documents requested by the relevant Lithuanian authorities."
+      ]
+    },
+    {
+      type: "paragraph",
+      content:
+        "Your university may also need to confirm your admission and study details through the relevant immigration process."
+    },
+    {
+      type: "paragraph",
+      content:
+        "Important: A university's IELTS waiver does not guarantee visa approval. Immigration authorities may assess whether you genuinely intend to study and whether your English communication ability is appropriate for your programme."
+    },
+    {
+      type: "paragraph",
+      content:
+        "Always check the latest requirements through the official Lithuanian Migration Department and the relevant application channel before submitting your documents."
+    },
+    {
+      type: "heading",
+      content: "9. How to Apply for the Lithuania September 2027 Intake Without IELTS?"
+    },
+    {
+      type: "paragraph",
+      content:
+        "Planning for the Lithuania September 2027 intake? Starting early gives you more time to explore universities and complete admission formalities."
+    },
+    {
+      type: "paragraph",
+      content: "Follow these simple steps:"
+    },
+    {
+      type: "subheading",
+      content: "Step 1: Choose Your Programme"
+    },
+    {
+      type: "paragraph",
+      content:
+        "Decide whether you want to pursue a bachelor's or master's degree. Shortlist courses according to your academic background and career plans."
+    },
+    {
+      type: "subheading",
+      content: "Step 2: Find IELTS Waiver Universities"
+    },
+    {
+      type: "paragraph",
+      content:
+        "Explore institutions that accept MOI certificates, alternative English tests or internal language assessments."
+    },
+    {
+      type: "subheading",
+      content: "Step 3: Check University Requirements"
+    },
+    {
+      type: "paragraph",
+      content:
+        "Visit the official programme page and confirm academic eligibility, language requirements, tuition fees and application deadlines."
+    },
+    {
+      type: "subheading",
+      content: "Step 4: Prepare Your Documents"
+    },
+    {
+      type: "paragraph",
+      content:
+        "Arrange your academic certificates, transcripts, passport, MOI certificate and other required documents."
+    },
+    {
+      type: "subheading",
+      content: "Step 5: Submit Your Application"
+    },
+    {
+      type: "paragraph",
+      content:
+        "Complete the university application and upload the required documents before the deadline."
+    },
+    {
+      type: "subheading",
+      content: "Step 6: Attend an Interview or English Assessment"
+    },
+    {
+      type: "paragraph",
+      content:
+        "If the university requires an interview or internal English examination, complete it as instructed."
+    },
+    {
+      type: "subheading",
+      content: "Step 7: Receive Your Admission Decision"
+    },
+    {
+      type: "paragraph",
+      content:
+        "Once your application is reviewed, the university will communicate its admission decision and further instructions."
+    },
+    {
+      type: "subheading",
+      content: "Step 8: Complete Immigration Formalities"
+    },
+    {
+      type: "paragraph",
+      content:
+        "Follow the applicable visa or temporary residence permit procedure and prepare for your journey to Lithuania."
+    },
+    {
+      type: "paragraph",
+      content:
+        "Don't wait until the last minute. Document recognition and university admission procedures can take several weeks or longer."
+    },
+    {
+      type: "heading",
+      content: "10. Why Take Help from Study Abroad Consultants for Lithuania?"
+    },
+    {
+      type: "paragraph",
+      content:
+        "Applying to a foreign university without IELTS may sound simple, but understanding individual university requirements, preparing an MOI certificate and completing admission formalities can take time."
+    },
+    {
+      type: "paragraph",
+      content:
+        "This is where experienced study abroad consultants can make the process easier."
+    },
+    {
+      type: "paragraph",
+      content: "They can help you with:"
+    },
+    {
+      type: "list",
+      items: [
+        "Shortlisting suitable Lithuanian universities and programmes.",
+        "Understanding IELTS waiver and MOI requirements.",
+        "Reviewing academic eligibility.",
+        "Preparing application documents.",
+        "Understanding tuition fees and education costs.",
+        "Guidance with student visa documentation.",
+        "Preparing for university interviews, where required."
+      ]
+    },
+    {
+      type: "paragraph",
+      content:
+        "Working with the right study abroad consultancy can help you understand the process and avoid common application mistakes."
+    },
+    {
+      type: "paragraph",
+      content:
+        "If you're planning to study in Lithuania in 2027, start exploring your options early and make sure your chosen university accepts your English proficiency documents."
+    },
+    {
+      type: "heading",
+      content: "Frequently Asked Questions About Studying in Lithuania Without IELTS 2027"
+    },
+    {
+      type: "paragraph",
+      content:
+        "Here are answers to some common questions Indian students have about studying in Lithuania without IELTS."
+    }
+  ],
+
+  faqs: [
+    {
+      question: "Can Indian students study in Lithuania without IELTS in 2027?",
+      answer:
+        "Yes, Indian students can study in Lithuania without IELTS if their selected university accepts alternative English proficiency proof, such as an MOI certificate, previous English-medium education or an internal English assessment."
+    },
+    {
+      question: "Which universities in Lithuania accept MOI instead of IELTS?",
+      answer:
+        "Universities and institutions worth exploring include Vilnius University, Kaunas University of Technology (KTU), Vytautas Magnus University, VILNIUS TECH, Klaipeda State University of Applied Social Sciences and SMK University of Applied Social Sciences. Acceptance depends on the programme and university admission policy."
+    },
+    {
+      question: "Can I study in Lithuania without IELTS after 12th?",
+      answer:
+        "Yes, students can apply for bachelor's programmes after Class 12 without IELTS if their chosen university accepts an alternative English proficiency assessment. Academic qualifications and other admission requirements must also be fulfilled."
+    },
+    {
+      question: "Can I get a Lithuanian student visa without IELTS?",
+      answer:
+        "Yes, IELTS is not universally compulsory as a standalone immigration document for every student. However, applicants must meet the applicable visa or temporary residence permit requirements, including admission confirmation, financial proof and health insurance. An IELTS waiver does not guarantee visa approval."
+    },
+    {
+      question: "What is an MOI certificate for studying in Lithuania?",
+      answer: "MOI stands for Medium of Instruction. It is an official document issued by your previous school, college or university confirming that English was the language of instruction during your education. Some Lithuanian universities accept it as an alternative to IELTS, subject to their admission requirements."
+    },
+    {
+      question: "Can I study in Lithuania without IELTS for a master's degree?",
+      answer: "Yes, students who have completed their bachelor's degree may apply for master's programmes without IELTS at universities that offer English language exemptions. They may need to submit an MOI certificate or other accepted proof of English-medium education."
+    },
+    {
+      question: "How much does it cost to study in Lithuania without IELTS?",
+      answer: "According to the indicative figures in this guide, tuition fees start from approximately €1,300 per year for bachelor's programmes, €2,300 for master's programmes and €8,400 for doctoral studies. Monthly living expenses are estimated at €500–€800. Actual costs depend on the university and programme."
+    },
+    {
+      question: "Do all Lithuanian universities accept MOI certificates?",
+      answer: "No, not all Lithuanian universities accept MOI certificates, and acceptance is not automatic. Each institution has its own English language requirements. Students should confirm the latest requirements for their selected programme before applying."
+    },
+    {
+      question: "Can I use TOEFL, PTE or Duolingo instead of IELTS in Lithuania?",
+      answer: "Some Lithuanian universities may accept alternative English language tests such as TOEFL, PTE or Duolingo. However, accepted tests and minimum score requirements vary by institution and programme."
+    },
+    {
+      question: "When should I apply for the September 2027 intake in Lithuania?",
+      answer: "It is advisable to start preparing several months before the September 2027 intake. Shortlist universities, check admission and English language requirements, arrange your academic documents and MOI certificate, and submit your application before the university deadline."
+    }
+  ]
 }
 ];
