@@ -9380,5 +9380,521 @@ export const blogs = [
       answer: "Eligible international master's students holding the required residence permit can work full-time during their studies, subject to applicable immigration regulations. After graduation, eligible students may apply for a temporary residence permit for up to 12 months to search for employment or pursue self-employment."
     }
   ]
+},
+{
+  id: 26,
+  title: "Lithuania Study Costs 2027: From University Fees to Daily Expenses",
+  slug: "lithuania-study-costs-2027-university-fees-living-expenses",
+  metaTitle: "Lithuania Study Costs 2027 | Tuition Fees & Living Expenses",
+  metaDescription: "Explore Lithuania study costs for 2027, including university tuition fees in INR, monthly living expenses, accommodation, scholarships and first-year budgets.",
+  image: "/images/blogs/lithuania-study-costs-2027.webp",
+  keywords: [
+    "Lithuania study costs 2027",
+    "cost of studying in Lithuania for Indian students",
+    "Lithuania tuition fees in Indian rupees",
+    "Lithuania university fees 2027",
+    "Lithuania living expenses for students",
+    "study in Lithuania cost",
+    "Lithuania bachelor's tuition fees",
+    "Lithuania master's tuition fees",
+    "Lithuania accommodation costs",
+    "Lithuania monthly expenses",
+    "Lithuania study budget for Indian students",
+    "Lithuania education cost in INR",
+    "affordable universities in Lithuania",
+    "Lithuania scholarships for Indian students",
+    "VILNIUS TECH tuition fees 2027",
+    "Lithuania study abroad consultants"
+  ],
+  category: "Lithuania",
+  publishDate: "2026-12-15",
+  readingTime: "8 min read",
+  sections: [
+    {
+      type: "paragraph",
+      content: "Thinking about studying in Europe without spending a fortune? Lithuania deserves a place on your shortlist. With internationally recognised universities, English-taught programmes and comparatively manageable living costs, this Baltic country is becoming an interesting option for Indian students."
+    },
+    {
+      type: "paragraph",
+      content: "But before choosing a university, there's one question worth answering: how much money will you actually need?"
+    },
+    {
+      type: "paragraph",
+      content: "The cost of studying in Lithuania depends on your course, university, accommodation and lifestyle. Your tuition fees might look affordable, but you also need to consider rent, groceries, transportation, health insurance and other expenses."
+    },
+    {
+      type: "paragraph",
+      content: "So, let's break down the complete study budget, including Lithuania tuition fees in Indian rupees, monthly living expenses and the overall investment required to study in Lithuania in 2027."
+    },
+    {
+      type: "heading",
+      content: "1. What Is the Average Cost of Studying in Lithuania?"
+    },
+    {
+      type: "paragraph",
+      content: "Lithuania offers different tuition structures depending on the university and programme. Generally, bachelor's and master's degrees are more affordable than specialised courses such as medicine and dentistry."
+    },
+    {
+      type: "paragraph",
+      content: "For international students, a realistic planning range is:"
+    },
+    {
+      type: "table",
+      title: "Average Tuition Fees in Lithuania",
+      content: [
+        {
+          type: "row",
+          items: ["Study Programme", "Annual Tuition Fees (EUR)", "Approx. Fees in INR"]
+        },
+        {
+          type: "row",
+          items: ["Bachelor's", "€3,200–€6,300", "₹3.16–₹6.22 lakh"]
+        },
+        {
+          type: "row",
+          items: ["Master's", "€4,500–€7,000", "₹4.44–₹6.91 lakh"]
+        },
+        {
+          type: "row",
+          items: ["Medicine & Dentistry", "Can exceed €14,000", "Can exceed ₹13.81 lakh"]
+        }
+      ]
+    },
+    {
+      type: "paragraph",
+      content: "INR estimates use an illustrative exchange rate of €1 = ₹98.69. Actual fees depend on the programme and university."
+    },
+    {
+      type: "paragraph",
+      content: "These are indicative ranges rather than fixed prices. Some programmes may charge less, while specialised courses can cost significantly more."
+    },
+    {
+      type: "paragraph",
+      content: "The best way to calculate your budget is to check the exact annual tuition fee mentioned on your selected university's official programme page."
+    },
+    {
+      type: "heading",
+      content: "2. Lithuania Tuition Fees in Indian Rupees: What Will Your Course Cost?"
+    },
+    {
+      type: "paragraph",
+      content: "Not every course comes with the same price tag. Your chosen subject can make a noticeable difference to your education budget."
+    },
+    {
+      type: "paragraph",
+      content: "Here's what Indian students should consider:"
+    },
+    {
+      type: "list",
+      items: [
+        {
+          title: "Business and Management:",
+          description: "Business administration, international business and management programmes can be attractive options for students looking for comparatively affordable European education."
+        },
+        {
+          title: "Engineering and Technology:",
+          description: "Technical programmes, including mechanical engineering, information technology and computer science, may have higher fees depending on the institution."
+        },
+        {
+          title: "Social Sciences and Humanities:",
+          description: "These courses can offer relatively economical tuition options compared with specialised professional degrees."
+        },
+        {
+          title: "Medicine and Healthcare:",
+          description: "Medical and dental programmes generally require a considerably higher financial commitment."
+        }
+      ]
+    },
+    {
+      type: "paragraph",
+      content: "For example, VILNIUS TECH lists different non-EU tuition fees for its 2027–28 intake, with several bachelor's programmes starting around €3,600–€3,950 annually and selected master's programmes around €5,450 annually."
+    },
+    {
+      type: "paragraph",
+      content: "This is why comparing universities based only on their advertised minimum fees isn't enough. Always compare the actual course fee before making your decision."
+    },
+    {
+      type: "heading",
+      content: "3. Lithuania Living Expenses: How Much Will You Spend Every Month?"
+    },
+    {
+      type: "paragraph",
+      content: "Tuition is only one part of the calculation. Your monthly spending will depend mainly on where you live and how you manage your daily routine."
+    },
+    {
+      type: "paragraph",
+      content: "The European Education Area estimates student living expenses in Lithuania at approximately €500–€800 per month."
+    },
+    {
+      type: "paragraph",
+      content: "Here's an indicative monthly breakdown:"
+    },
+    {
+      type: "table",
+      title: "Monthly Living Expenses in Lithuania",
+      content: [
+        {
+          type: "row",
+          items: ["Expense", "Monthly Budget"]
+        },
+        {
+          type: "row",
+          items: ["Accommodation", "€150–€350"]
+        },
+        {
+          type: "row",
+          items: ["Food and groceries", "€150–€220"]
+        },
+        {
+          type: "row",
+          items: ["Transportation", "€10–€30"]
+        },
+        {
+          type: "row",
+          items: ["Utilities and internet", "€30–€70"]
+        },
+        {
+          type: "row",
+          items: ["Personal expenses", "€50–€80"]
+        },
+        {
+          type: "row",
+          items: ["Study and miscellaneous costs", "€20–€50"]
+        }
+      ]
+    },
+    {
+      type: "paragraph",
+      content: "These are planning estimates, not fixed prices. Some accommodation packages include utilities, while private rentals may require separate payments."
+    },
+    {
+      type: "subheading",
+      content: "Accommodation: Dormitory or Private Apartment?"
+    },
+    {
+      type: "paragraph",
+      content: "Your accommodation choice can make a big difference to your monthly budget."
+    },
+    {
+      type: "list",
+      items: [
+        {
+          title: "University dormitories:",
+          description: "Usually a more economical choice for students who want to manage their expenses."
+        },
+        {
+          title: "Shared apartments:",
+          description: "Suitable for students who prefer more independence while splitting rent with roommates."
+        },
+        {
+          title: "Private accommodation:",
+          description: "Offers greater privacy but can increase monthly spending, particularly in popular locations."
+        }
+      ]
+    },
+    {
+      type: "paragraph",
+      content: "If saving money is your priority, university accommodation or shared housing is worth considering."
+    },
+    {
+      type: "subheading",
+      content: "Food and Transportation"
+    },
+    {
+      type: "paragraph",
+      content: "Cooking at home, shopping for groceries and using student transport discounts can help keep daily expenses under control."
+    },
+    {
+      type: "paragraph",
+      content: "Eating out regularly, ordering food and travelling frequently can increase your monthly budget. Small spending habits can make a noticeable difference over an entire academic year."
+    },
+    {
+      type: "heading",
+      content: "4. Which Lithuanian City Is More Affordable for Students?"
+    },
+    {
+      type: "paragraph",
+      content: "Your university location also matters when calculating your budget."
+    },
+    {
+      type: "subheading",
+      content: "Vilnius"
+    },
+    {
+      type: "paragraph",
+      content: "The capital offers several universities, student opportunities and a lively international environment. However, accommodation and private rentals can be more expensive."
+    },
+    {
+      type: "subheading",
+      content: "Kaunas"
+    },
+    {
+      type: "paragraph",
+      content: "A popular student city with established educational institutions. It can be a practical alternative for students looking to balance education and everyday expenses."
+    },
+    {
+      type: "subheading",
+      content: "Klaipėda"
+    },
+    {
+      type: "paragraph",
+      content: "A coastal university city where students can explore different accommodation and lifestyle options."
+    },
+    {
+      type: "paragraph",
+      content: "If your priority is affordability, compare accommodation costs alongside tuition fees rather than selecting a city based only on university rankings."
+    },
+    {
+      type: "heading",
+      content: "5. Lithuania Study Budget: Calculate Your First-Year Expenses"
+    },
+    {
+      type: "paragraph",
+      content: "Now comes the important part: how much should you actually arrange before moving to Lithuania?"
+    },
+    {
+      type: "paragraph",
+      content: "Let's consider a sample first-year budget for an Indian student."
+    },
+    {
+      type: "table",
+      title: "Estimated First-Year Budget for Bachelor's Students",
+      content: [
+        {
+          type: "row",
+          items: ["Expense", "Estimated Annual Cost"]
+        },
+        {
+          type: "row",
+          items: ["Bachelor's tuition", "₹3.16–₹6.22 lakh"]
+        },
+        {
+          type: "row",
+          items: ["Living expenses (12 months)", "₹5.92–₹9.47 lakh"]
+        },
+        {
+          type: "row",
+          items: ["Total estimated budget", "₹9.08–₹15.69 lakh"]
+        }
+      ]
+    },
+    {
+      type: "paragraph",
+      content: "For a master's student:"
+    },
+    {
+      type: "table",
+      title: "Estimated First-Year Budget for Master's Students",
+      content: [
+        {
+          type: "row",
+          items: ["Expense", "Estimated Annual Cost"]
+        },
+        {
+          type: "row",
+          items: ["Master's tuition", "₹4.44–₹6.91 lakh"]
+        },
+        {
+          type: "row",
+          items: ["Living expenses (12 months)", "₹5.92–₹9.47 lakh"]
+        },
+        {
+          type: "row",
+          items: ["Total estimated budget", "₹10.36–₹16.38 lakh"]
+        }
+      ]
+    },
+    {
+      type: "paragraph",
+      content: "These calculations use the indicative fee and living-cost ranges mentioned above."
+    },
+    {
+      type: "paragraph",
+      content: "Your actual first-year expenses may also include:"
+    },
+    {
+      type: "list",
+      items: [
+        "University application and registration charges.",
+        "Visa and temporary residence permit expenses.",
+        "Health insurance.",
+        "Flight tickets from India to Lithuania.",
+        "Initial accommodation deposits.",
+        "Other arrival and settlement expenses."
+      ]
+    },
+    {
+      type: "paragraph",
+      content: "Keep an additional financial buffer instead of planning your entire move around tuition and monthly living costs alone."
+    },
+    {
+      type: "heading",
+      content: "6. Can Scholarships Reduce the Cost of Studying in Lithuania?"
+    },
+    {
+      type: "paragraph",
+      content: "Yes! Scholarships and university grants can make your education more manageable."
+    },
+    {
+      type: "paragraph",
+      content: "Depending on your eligibility, academic performance and chosen programme, you may explore:"
+    },
+    {
+      type: "list",
+      items: [
+        {
+          title: "Lithuanian State Scholarships:",
+          description: "Government-supported scholarship opportunities are available for eligible international students under specific programmes and conditions."
+        },
+        {
+          title: "University Scholarships:",
+          description: "Some Lithuanian universities offer merit-based scholarships, tuition discounts or financial assistance."
+        },
+        {
+          title: "Academic Grants:",
+          description: "Certain institutions provide funding opportunities based on academic achievements and individual eligibility."
+        }
+      ]
+    },
+    {
+      type: "paragraph",
+      content: "Don't assume every scholarship covers the complete tuition fee or living expenses. Check the eligibility criteria, application deadlines and benefits before including scholarship funding in your budget."
+    },
+    {
+      type: "paragraph",
+      content: [
+        {
+          type: "text",
+          text: "Explore official scholarship information: "
+        },
+        {
+          type: "link",
+          text: "Study in Lithuania Scholarships",
+          href: "https://studyin.lt/scholarships/"
+        }
+      ]
+    },
+    {
+      type: "heading",
+      content: "7. How Can a Study Abroad Consultancy Help You Plan Your Lithuania Budget?"
+    },
+    {
+      type: "paragraph",
+      content: "Choosing a university is exciting, but financial planning should never be an afterthought."
+    },
+    {
+      type: "paragraph",
+      content: "A reliable study abroad consultancy can help you understand the overall cost of studying in Lithuania and compare universities according to your academic profile and financial situation."
+    },
+    {
+      type: "paragraph",
+      content: "The guidance may include:"
+    },
+    {
+      type: "list",
+      items: [
+        "Comparing tuition fees across Lithuanian universities.",
+        "Shortlisting courses within your budget.",
+        "Understanding accommodation and living expenses.",
+        "Exploring suitable scholarship opportunities.",
+        "Preparing financial and admission documents.",
+        "Understanding visa and pre-departure requirements."
+      ]
+    },
+    {
+      type: "paragraph",
+      content: "At Indo European, students can get guidance throughout their study abroad journey, from university selection and admission applications to visa documentation."
+    },
+    {
+      type: "paragraph",
+      content: "The idea is simple: make informed decisions before investing in your international education."
+    },
+    {
+      type: "paragraph",
+      content: [
+        {
+          type: "text",
+          text: "Explore study abroad guidance at "
+        },
+        {
+          type: "link",
+          text: "Indo European Study Abroad Consultancy",
+          href: "/"
+        },
+        {
+          type: "text",
+          text: " and get support with your Lithuania university selection, admission applications and visa preparation."
+        }
+      ]
+    },
+    {
+      type: "heading",
+      content: "8. Is Lithuania Worth the Investment for Indian Students?"
+    },
+    {
+      type: "paragraph",
+      content: "If you're looking for European education with a manageable budget, Lithuania is worth exploring."
+    },
+    {
+      type: "paragraph",
+      content: "It offers a range of English-taught programmes, different university options and a student living-cost estimate that can be more manageable than in several higher-cost European destinations."
+    },
+    {
+      type: "paragraph",
+      content: "However, affordability should not be your only deciding factor. Check the university's recognition, programme curriculum, internship opportunities, career prospects and the total amount you will spend throughout your degree."
+    },
+    {
+      type: "paragraph",
+      content: "A well-planned budget can help you enjoy your student experience without unnecessary financial pressure."
+    },
+    {
+      type: "heading",
+      content: "Make Your Lithuania Study Budget Work Smarter!"
+    },
+    {
+      type: "paragraph",
+      content: "Studying abroad doesn't always mean spending an overwhelming amount of money. With the right university, course and accommodation choices, you can plan your European education more confidently."
+    },
+    {
+      type: "paragraph",
+      content: "Before applying, calculate your tuition, monthly expenses and additional settlement costs. Compare different universities and explore scholarships that match your profile."
+    },
+    {
+      type: "paragraph",
+      content: [
+        {
+          type: "text",
+          text: "Looking to study in Lithuania in 2027? Connect with "
+        },
+        {
+          type: "link",
+          text: "Indo European Study Abroad Consultancy",
+          href: "/"
+        },
+        {
+          type: "text",
+          text: " for guidance on university selection, admissions and visa preparation. Your European education journey starts with a smart plan!"
+        }
+      ]
+    }
+  ],
+  faqs: [
+    {
+      question: "1. What is the average cost of studying in Lithuania for Indian students in 2027?",
+      answer: "The average annual tuition fee ranges from €3,200 to €6,300 for bachelor's programmes and €4,500 to €7,000 for master's programmes. Including living expenses, students should plan for approximately ₹9–16 lakh for the first year, depending on their course and lifestyle."
+    },
+    {
+      question: "2. What are the living expenses in Lithuania for international students?",
+      answer: "International students can expect to spend approximately €500–€800 per month on accommodation, food, transportation, utilities and personal expenses. Actual costs depend on the city and accommodation choices."
+    },
+    {
+      question: "3. Is Lithuania affordable for Indian students?",
+      answer: "Yes, Lithuania can be an affordable European study destination for Indian students. Its comparatively manageable tuition fees and living expenses make it worth considering when exploring higher education options in Europe."
+    },
+    {
+      question: "4. What are the tuition fees for bachelor's and master's degrees in Lithuania?",
+      answer: "Bachelor's tuition fees generally range from €3,200 to €6,300 per year, while master's programmes typically cost between €4,500 and €7,000 annually. Fees vary depending on the university and course."
+    }
+  ]
 }
 ];
